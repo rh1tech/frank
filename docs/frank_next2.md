@@ -25,7 +25,7 @@ This is revision B (2.00). Revision A (1.xx), with an ESP8266 and a CH343P conso
 | Video | HDMI, driven by the master's HSTX | GPIO12–19 |
 | Audio | TLV320DAC3100 codec | Speaker connector and a 3.5 mm headphone jack |
 | Storage | microSD, 4-bit SDIO | GPIO0, 1, 4–7 |
-| USB | CH334F hub with three USB-A host ports; TS3USB221 multiplexer | The master's USB goes to the hub or to the USB-C socket |
+| USB | CH334F hub with three USB-A host ports; TS3USB221 multiplexer | The master's USB goes to the hub or to the USB-C socket; TPD4S012 ESD on every port |
 | Wireless | Raspberry Pi RM2 (CYW43439) | WiFi and Bluetooth, on the slave |
 | Clock | RV-3032-C7 RTC with a CR1220 backup cell | I²C 0x51 |
 | I/O expander | PCF8574 | I²C 0x20: slave reset, SD card detect, USB multiplexer |
@@ -43,7 +43,7 @@ This is revision B (2.00). Revision A (1.xx), with an ESP8266 and a CH343P conso
 | USB-C "RP2350A" | Power; flashing and console for the slave |
 | 3.5 mm green | Headphone / line out |
 | 3.5 mm pink | Tape input |
-| Speaker | JST connector for a small speaker |
+| Speaker | JST-GH connector for a small speaker |
 | UART (J10) | The master's UART0 (GPIO46 TX, GPIO45 RX), 3.3 V |
 | microSD | ROMs, disk images, WADs |
 | MBOOT / MRST | The master's BOOTSEL and reset |

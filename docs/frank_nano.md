@@ -20,8 +20,8 @@ FRANK Nano is the smallest FRANK: an RP2350A with 16 MB flash and 8 MB PSRAM on 
 | Audio | HDMI audio | No analogue output |
 | Storage | microSD, SPI | GPIO4–7 |
 | USB | Two USB-C: the native port ("USB") and a PIO-USB host port ("PIO") | USBLC6 ESD on both |
-| Power | ME6211 3.3 V regulator; Schottky diodes from either USB-C | |
-| Status | Blue and green LEDs | |
+| Power | From the "USB" port: Schottky diodes to the board (and on to the PIO port's device) and to the HDMI 5 V; ME6211 3.3 V regulator | |
+| Status | Blue LED on GPIO25, green power LED | |
 
 ## Connectors and controls
 
@@ -41,7 +41,7 @@ FRANK Nano is the smallest FRANK: an RP2350A with 16 MB flash and 8 MB PSRAM on 
 | 8 | PSRAM chip select |
 | 12–19 | HDMI: clock pair, D0, D1, D2 (N before P) |
 | 20, 21 | PIO-USB D+, D− |
-| 25 | LED |
+| 25 | Blue LED |
 
 ## Building it
 

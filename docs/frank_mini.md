@@ -19,7 +19,7 @@ It succeeds MiniFRANK, which is in [frank-archive](https://github.com/rh1tech/fr
 |-----------|-------|-------|
 | Compute | RP2350A (QFN-60), W25Q128JV 16 MB flash, ESP-PSRAM64H 8 MB PSRAM | PSRAM on GPIO8 |
 | Video | HDMI and VGA (DE-15) | Both from GPIO12–19: a firmware picks one |
-| Audio | TDA1387T I²S DAC, LM358 output stage, 74HC4052 audio multiplexer | 3.5 mm line out; HDMI audio |
+| Audio | TDA1387T I²S DAC, LM358 output stage, 74HC4052 audio multiplexer (the TDA1387 or the TurboSound module) | 3.5 mm line out; HDMI audio |
 | Sound expansion | 2 × 5 header | I²S out and a stereo return, for the TurboSound module |
 | Storage | microSD, SPI | GPIO4–7 |
 | PS/2 | Mini-DIN 6, TXS0104 level shifter | Keyboard and mouse on one socket (use a Y-splitter for both) |
@@ -29,6 +29,7 @@ It succeeds MiniFRANK, which is in [frank-archive](https://github.com/rh1tech/fr
 | Clock | RV-3032-C7 RTC with a CR1220 backup cell | I²C on GPIO28/29 |
 | Tape | 3.5 mm input, CD4069 shaper | GPIO22 |
 | Power | USB-C, SY8089 buck, 1.5 A polyfuse | Power switch |
+| Status | Blue LED on GPIO25, green power LED, red USB overcurrent LED | |
 
 ## Connectors and controls
 
@@ -42,7 +43,7 @@ It succeeds MiniFRANK, which is in [frank-archive](https://github.com/rh1tech/fr
 | 3.5 mm × 2 | Line out; tape input |
 | Ext_Sound | TurboSound module header |
 | UART, DEBUG | JST-SH: the RP2350's UART and SWD |
-| DIP switch (3) | Audio source, tape input, USB to the USB-C socket |
+| DIP switch (3) | Audio source (TDA1387 or TurboSound), tape input, USB to the USB-C socket |
 | Power switch | On/off; the Force On jumper bridges it |
 | RP Boot, RP Reset | BOOTSEL and reset (two of each, either works) |
 | ESP Boot, ESP Reset | Boot mode and reset of the ESP-01S |
@@ -58,11 +59,11 @@ It succeeds MiniFRANK, which is in [frank-archive](https://github.com/rh1tech/fr
 | 2, 3 | PS/2 keyboard clock, data |
 | 4–7 | microSD DAT0, CS (DAT3), CLK, CMD |
 | 8 | PSRAM chip select |
-| 9–11 | I²S DATA, BCLK, LRCK (also PWM through the audio multiplexer) |
+| 9–11 | I²S DATA, BCLK, LRCK |
 | 12–19 | HDMI or VGA (R, G, B, sync) |
 | 20, 21 | Gamepad clock, latch; ESP-01S TX, RX |
 | 22 | Tape input |
-| 25 | LED |
+| 25 | Blue LED |
 | 26, 27 | Gamepad data 1, data 2 |
 | 28, 29 | I²C SDA, SCL (RV-3032) |
 

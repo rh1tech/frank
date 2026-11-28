@@ -19,7 +19,7 @@ This is the 2-layer design (1.00). The first FRANK PGA, a 4-layer board, is in [
 |-----------|-------|-------|
 | Compute | Pimoroni PGA2350 (RP2350B, 16 MB flash, 8 MB PSRAM) | In a PGA socket or soldered |
 | Video | HDMI, VGA (DE-15) and composite (RCA) | All from GPIO12–19: a firmware picks one |
-| Audio | TDA1387T I²S DAC, LM358 output stage, 74HC4052 audio multiplexer | 3.5 mm line out; HDMI audio |
+| Audio | TDA1387T I²S DAC, LM358 output stage | 3.5 mm line out; HDMI audio |
 | Storage | microSD, SPI | GPIO4–7 |
 | PS/2 | Mini-DIN 6, TXS0104 level shifter | Keyboard and mouse on one socket (use a Y-splitter for both) |
 | USB | 74HC4052 USB multiplexer, MW7211A four-port hub, four USB-A ports | CH217K current limit and USBLC6 ESD on every port |
@@ -49,14 +49,14 @@ This is the 2-layer design (1.00). The first FRANK PGA, a 4-layer board, is in [
 
 | GPIO | Function |
 |------|----------|
-| 0, 1 | PS/2 mouse clock, data |
+| 0, 1 | PS/2 mouse clock, data (UART0 TX/RX on the UART header when the mouse is unused) |
 | 2, 3 | PS/2 keyboard clock, data |
 | 4–7 | microSD DAT0, CS (DAT3), CLK, CMD |
-| 9–11 | I²S DATA, BCLK, LRCK (also PWM through the audio multiplexer) |
+| 9–11 | I²S DATA, BCLK, LRCK |
 | 12–19 | HDMI, VGA (R, G, B, sync) or composite |
 | 22 | Tape input |
 | 23, 24, 36 | ESP-01 GPIO2, GPIO0, reset |
-| 25 | LED |
+| 25 | Blue LED |
 | 28, 29 | I²C SDA, SCL (DS3231) |
 | 38, 39 | ESP-01 RX, TX |
 | 47 | PSRAM (on the module) |

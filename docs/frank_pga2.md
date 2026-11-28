@@ -4,7 +4,7 @@
   <img src="./boards/3d/frank_pga2-iso.png" alt="FRANK PGA2 3D render" width="640">
 </p>
 
-FRANK PGA2 is the dual-die FRANK built from modules: two [Pimoroni PGA2350](https://shop.pimoroni.com/products/pga2350) (RP2350B, 16 MB flash and 8 MB PSRAM each) on a two-layer board you can solder by hand. The master runs the emulator, video, sound and storage; the slave hosts the USB hub. They are joined by the same two 8-bit buses as FRANK Next and FRANK Core 2, wired the same way: the slave's pinout is the Core 2 / FRANK Next rev A slave's.
+FRANK PGA2 is the dual-die FRANK built from modules: two [Pimoroni PGA2350](https://shop.pimoroni.com/products/pga2350) (RP2350B, 16 MB flash and 8 MB PSRAM each) on a two-layer board you can solder by hand. The master runs the emulator, video, sound and storage and is the USB host; the slave is free for whatever a firmware gives it. They are joined by the same two 8-bit buses as FRANK Next and FRANK Core 2, wired the same way: the slave's pinout is the Core 2 / FRANK Next rev A slave's.
 
 > **Status:** 1.00 is ready for fabrication. No board has been built and tested yet.
 
@@ -18,16 +18,17 @@ FRANK PGA2 is the dual-die FRANK built from modules: two [Pimoroni PGA2350](http
 | Subsystem | Parts | Notes |
 |-----------|-------|-------|
 | Master | Pimoroni PGA2350 (RP2350B, 16 MB flash, 8 MB PSRAM) | In a PGA socket or soldered |
-| Slave | Pimoroni PGA2350 (RP2350B, 16 MB flash, 8 MB PSRAM) | Hosts the USB hub |
+| Slave | Pimoroni PGA2350 (RP2350B, 16 MB flash, 8 MB PSRAM) | Also on the first USB hub, as a device |
 | Link | Two 8-bit source-synchronous buses, frame sync, two doorbells, the slave's RUN | Master GPIO20–43 |
 | Video | HDMI and VGA (DE-15) | Both from master GPIO12–19 |
-| Audio | TDA1387T I²S DAC, LM358 output stage, 74HC4052 audio multiplexer | 3.5 mm line out; HDMI audio |
+| Audio | TDA1387T I²S DAC, LM358 output stage | 3.5 mm line out; HDMI audio |
 | Storage | microSD, SPI | Master GPIO4–7 |
-| USB | MW7211A four-port hub, two 74HC4052 USB multiplexers, four USB-A ports | CH217K current limit and USBLC6 ESD on every port |
+| USB | Two MW7211A hubs, two 74HC4052 USB multiplexers, four USB-A ports | The first hub carries the slave and the second hub; the second hub the four USB-A ports. CH217K current limit and USBLC6 ESD on every port |
 | WiFi | ESP-01 / ESP-01S socket | Master UART on GPIO44/45 |
 | Clock | DS3231MZ RTC with a CR1220 backup cell | Master I²C on GPIO2/3 |
 | Tape | 3.5 mm input, CD4069 shaper | Master GPIO46 |
-| Power | USB-C, or 9–12 V DC through an MP1584 buck; SY8089 3.3 V bucks | SMAJ15A surge protection, polyfuses, power switch |
+| Power | USB-C, or 9–12 V DC through an MP1584 buck; SY8089 3.3 V buck | SMAJ15A surge protection, polyfuses, power switch |
+| Status | Blue LEDs on master GPIO8 and slave GPIO26, green power LED, red USB overcurrent LED | |
 
 ## Connectors and controls
 
@@ -38,9 +39,12 @@ FRANK PGA2 is the dual-die FRANK built from modules: two [Pimoroni PGA2350](http
 | USB-C | Power; flashing and console when USB MODE is set to it |
 | DC jack | 9–12 V input |
 | 3.5 mm × 2 | Line out; tape input |
-| USB MODE | Play: the master is the USB host through the hub (the four USB-A ports and the slave hang off it). Flash: the USB-C socket feeds the hub, and a computer sees both modules |
+| USB MODE | Play: the master is the USB host through the hubs (the four USB-A ports and the slave hang off them). Flash: the USB-C socket feeds the hubs, and a computer sees both modules |
 | POWER | Power switch (the Force On jumper bridges it) |
 | RP Boot, RP Reset (× 2) | BOOTSEL and reset of each module |
+| ESP Boot, ESP Reset | Boot mode and reset of the ESP-01 |
+| UART M, UART S, DEBUG × 2 | JST-SH: each module's UART (master GPIO0/1, slave GPIO24/25) and SWD |
+| Jumpers | Force On (bridges POWER), USB Debug (holds USB MODE at flash) |
 
 ## GPIO map (master)
 
@@ -49,7 +53,7 @@ FRANK PGA2 is the dual-die FRANK built from modules: two [Pimoroni PGA2350](http
 | 0, 1 | UART0 TX, RX |
 | 2, 3 | I²C SDA, SCL (DS3231) |
 | 4–7 | microSD DAT0, CS (DAT3), CLK, CMD |
-| 8 | LED |
+| 8 | Blue LED |
 | 9–11 | I²S DATA, BCLK, LRCK |
 | 12–19 | HDMI or VGA |
 | 20–29 | Link bus A (master → slave): D0–D7, CLK, VALID |
