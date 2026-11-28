@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "e54a2d34-15de-4a83-a5a1-874852077e98")
+	(uuid "6e1ac05f-0f25-434f-b911-5acb9f47ffbb")
 	(paper "A4")
 	(title_block
 		(title "${NAME}")
@@ -10,6 +10,7 @@
 		(rev "${VERSION}")
 		(company "Mikhail Matveev")
 		(comment 1 "https://github.com/rh1tech/frank")
+		(comment 2 "Block code: SD")
 	)
 	(lib_symbols
 		(symbol "FRANK:+3V3"
@@ -462,7 +463,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/693072010801.pdf"
+			(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -789,26 +790,32 @@
 		)
 	)
 	(junction
-		(at 162.56 115.57)
+		(at 128.27 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "512e9db4-5884-4b88-8f1e-1ac3ffad68f3")
 	)
 	(no_connect
-		(at 218.44 130.81)
-		(uuid "106a45bc-2512-4054-a561-15c1ef5ffa95")
-	)
-	(no_connect
-		(at 175.26 125.73)
+		(at 140.97 111.76)
 		(uuid "589f6ee3-167e-490e-8dd4-d89c1b16a04b")
 	)
 	(no_connect
-		(at 175.26 107.95)
+		(at 140.97 93.98)
 		(uuid "9e1d4163-59e9-4dd9-88d7-7e611ec08783")
 	)
 	(wire
 		(pts
-			(xy 162.56 115.57) (xy 156.21 115.57)
+			(xy 184.15 116.84) (xy 189.23 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b26b0f9-92f2-48e4-95e9-111b7ed05259")
+	)
+	(wire
+		(pts
+			(xy 128.27 101.6) (xy 121.92 101.6)
 		)
 		(stroke
 			(width 0)
@@ -818,7 +825,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 115.57) (xy 175.26 115.57)
+			(xy 128.27 101.6) (xy 140.97 101.6)
 		)
 		(stroke
 			(width 0)
@@ -828,7 +835,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 120.65) (xy 162.56 115.57)
+			(xy 128.27 106.68) (xy 128.27 101.6)
 		)
 		(stroke
 			(width 0)
@@ -838,7 +845,7 @@
 	)
 	(hierarchical_label "CMD"
 		(shape input)
-		(at 175.26 113.03 180)
+		(at 140.97 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -849,7 +856,7 @@
 	)
 	(hierarchical_label "DAT0"
 		(shape input)
-		(at 175.26 123.19 180)
+		(at 140.97 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -860,7 +867,7 @@
 	)
 	(hierarchical_label "CDDAT3"
 		(shape input)
-		(at 175.26 110.49 180)
+		(at 140.97 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -871,7 +878,7 @@
 	)
 	(hierarchical_label "CLK"
 		(shape input)
-		(at 175.26 118.11 180)
+		(at 140.97 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -882,7 +889,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:C")
-		(at 152.4 115.57 90)
+		(at 118.11 101.6 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -891,8 +898,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b272323-4cf1-4256-8053-ccca6508e686")
-		(property "Reference" "C38"
-			(at 151.2316 112.649 0)
+		(property "Reference" "C21"
+			(at 116.9416 98.679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -902,8 +909,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
-			(at 153.543 112.649 0)
+		(property "Value" "100n 50V"
+			(at 119.253 98.679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -914,7 +921,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
-			(at 156.21 114.6048 0)
+			(at 121.92 100.6348 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -925,7 +932,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 115.57 0)
+			(at 118.11 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -936,7 +943,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 152.4 115.57 0)
+			(at 118.11 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -947,7 +954,7 @@
 			)
 		)
 		(property "AliExpress" "https://www.aliexpress.com/item/33008008276.html"
-			(at 152.4 115.57 0)
+			(at 118.11 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -965,8 +972,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/dbf06091-211f-46b3-925d-d56e297fd0d1"
-					(reference "C38")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/2c4f3d61-a7e5-4577-a248-8f0ced99d1af"
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -974,7 +981,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:+3V3")
-		(at 162.56 120.65 180)
+		(at 128.27 106.68 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -984,8 +991,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32d9018f-5322-4d0e-9f88-962e404387e9")
-		(property "Reference" "#PWR0143"
-			(at 162.56 116.84 0)
+		(property "Reference" "#PWR170"
+			(at 128.27 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -996,7 +1003,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 162.56 125.73 0)
+			(at 128.27 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1006,7 +1013,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 120.65 0)
+			(at 128.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1017,7 +1024,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 120.65 0)
+			(at 128.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1028,7 +1035,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 162.56 120.65 0)
+			(at 128.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1043,8 +1050,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/dbf06091-211f-46b3-925d-d56e297fd0d1"
-					(reference "#PWR0143")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/2c4f3d61-a7e5-4577-a248-8f0ced99d1af"
+					(reference "#PWR170")
 					(unit 1)
 				)
 			)
@@ -1052,7 +1059,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:GND")
-		(at 148.59 115.57 270)
+		(at 114.3 101.6 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1061,8 +1068,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c4e3820-b9b0-4365-898e-b2c3b730f8f8")
-		(property "Reference" "#PWR0142"
-			(at 142.24 115.57 0)
+		(property "Reference" "#PWR169"
+			(at 107.95 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1073,7 +1080,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.05 121.92 0)
+			(at 111.76 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1085,7 +1092,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 115.57 0)
+			(at 114.3 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1096,7 +1103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 115.57 0)
+			(at 114.3 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1107,7 +1114,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.59 115.57 0)
+			(at 114.3 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1122,8 +1129,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/dbf06091-211f-46b3-925d-d56e297fd0d1"
-					(reference "#PWR0142")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/2c4f3d61-a7e5-4577-a248-8f0ced99d1af"
+					(reference "#PWR169")
 					(unit 1)
 				)
 			)
@@ -1131,7 +1138,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:GND")
-		(at 175.26 120.65 270)
+		(at 189.23 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1139,10 +1146,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cb64ad72-0f49-41b6-a9be-7d239255dc4a")
-		(property "Reference" "#PWR0144"
-			(at 168.91 120.65 0)
+		(uuid "7f5b2384-e442-4ad9-9b90-725e17edb6ad")
+		(property "Reference" "#PWR219"
+			(at 189.23 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1153,18 +1159,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 171.45 120.6499 90)
+			(at 189.23 120.65 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 120.65 0)
+			(at 189.23 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1175,7 +1181,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 120.65 0)
+			(at 189.23 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1186,7 +1192,86 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 175.26 120.65 0)
+			(at 189.23 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf410425-7436-4dc9-b06f-afd6250bc5a5")
+		)
+		(instances
+			(project "frank_pga"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/2c4f3d61-a7e5-4577-a248-8f0ced99d1af"
+					(reference "#PWR219")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:GND")
+		(at 140.97 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb64ad72-0f49-41b6-a9be-7d239255dc4a")
+		(property "Reference" "#PWR171"
+			(at 134.62 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 137.16 106.6799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 140.97 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1201,8 +1286,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/dbf06091-211f-46b3-925d-d56e297fd0d1"
-					(reference "#PWR0144")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/2c4f3d61-a7e5-4577-a248-8f0ced99d1af"
+					(reference "#PWR171")
 					(unit 1)
 				)
 			)
@@ -1210,7 +1295,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:Micro_SD_Card")
-		(at 198.12 115.57 0)
+		(at 163.83 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1220,8 +1305,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfd949e8-2da7-4fad-9a77-49c9cbc5d0d9")
-		(property "Reference" "J16"
-			(at 198.755 96.52 0)
+		(property "Reference" "J7"
+			(at 164.465 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1231,7 +1316,7 @@
 			)
 		)
 		(property "Value" "104031-0811"
-			(at 198.755 99.06 0)
+			(at 164.465 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1241,7 +1326,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:MicroSD_SMD_Long"
-			(at 227.33 107.95 0)
+			(at 193.04 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1251,8 +1336,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/693072010801.pdf"
-			(at 198.12 115.57 0)
+		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf"
+			(at 163.83 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1263,7 +1348,7 @@
 			)
 		)
 		(property "Description" "Micro SD Card Socket"
-			(at 198.12 115.57 0)
+			(at 163.83 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1274,7 +1359,7 @@
 			)
 		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005004214252441.html"
-			(at 198.12 115.57 0)
+			(at 163.83 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1313,8 +1398,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/dbf06091-211f-46b3-925d-d56e297fd0d1"
-					(reference "J16")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/2c4f3d61-a7e5-4577-a248-8f0ced99d1af"
+					(reference "J7")
 					(unit 1)
 				)
 			)

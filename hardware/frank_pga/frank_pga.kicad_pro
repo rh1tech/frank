@@ -22,9 +22,9 @@
           "arrow_length": 1270000,
           "extension_offset": 500000,
           "keep_text_aligned": true,
-          "suppress_zeroes": false,
+          "suppress_zeroes": true,
           "text_position": 0,
-          "units_format": 1
+          "units_format": 0
         },
         "fab_line_width": 0.1,
         "fab_text_italic": false,
@@ -39,19 +39,18 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 1.02,
-          "width": 3.74
+          "drill": 0.8,
+          "height": 1.27,
+          "width": 2.54
         },
-        "silk_line_width": 0.12,
+        "silk_line_width": 0.1,
         "silk_text_italic": false,
         "silk_text_size_h": 1.0,
         "silk_text_size_v": 1.0,
-        "silk_text_thickness": 0.15,
+        "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "45_degree_only": false,
-          "min_clearance": 0.3
+          "min_clearance": 0.15
         }
       },
       "diff_pair_dimensions": [
@@ -59,79 +58,25 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.2,
+          "via_gap": 0.25,
+          "width": 0.25
+        },
+        {
+          "gap": 0.2,
+          "via_gap": 0.3,
+          "width": 0.3
         }
       ],
       "drc_exclusions": [
         [
-          "annular_width|131610000|32849700|d91ce17e-eb70-4723-89b2-edbf83563b4a|00000000-0000-0000-0000-000000000000",
+          "text_thickness|125100000|143781453|1d8e8b2c-81ce-4a4b-9377-28356793616c|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "annular_width|131610000|37099700|f1a4515c-e080-42b7-92c4-9cda4aa6e09c|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "annular_width|210875000|106400000|46954d06-d291-43de-840d-ad1d377e458f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "annular_width|215125000|106400000|97b564be-3a1f-450d-abe7-dcb1599ac665|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "annular_width|227699136|58895688|921c8817-1776-4d02-9bb6-346740395e20|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "annular_width|227699136|63145688|501c80ba-9111-4ed6-93ae-b4238cbf3764|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "clearance|222365000|46250000|40c77cd9-83ce-474d-89c9-dd25fa812219|102c1047-29ac-4914-8007-ec33c68e7b30",
-          ""
-        ],
-        [
-          "clearance|222365000|51925000|bcdde40a-80a9-4211-a083-a5ca3fb3f56b|49c4de0a-680a-47e6-95c5-4820e206139c",
-          ""
-        ],
-        [
-          "net_conflict|144850000|37500000|f7122363-5363-4d24-8922-0fb3fc36aa55|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "net_conflict|219657700|96500000|dc2705e5-4204-48da-975a-827d974fdb29|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "shorting_items|137100000|26500000|dbe54ae3-ae9e-4dfe-9715-22b9a61b1f1e|dd5b9a39-05d9-4664-a7a3-35d000456f33",
-          ""
-        ],
-        [
-          "shorting_items|138000000|36100000|1ad606cc-5dc5-46a1-b150-de40c9074b0c|d8b88370-70ec-403e-b55a-eb6fd939daa8",
-          ""
-        ],
-        [
-          "shorting_items|152600000|26600000|0898918e-9344-4a54-9d55-c4c57950d065|c75f77c1-b376-49f5-bce8-2e1738ba9e8f",
-          ""
-        ],
-        [
-          "shorting_items|152600000|36100000|2cc9c1d5-220e-4b07-a8bb-cd78d9e06f72|555c0840-350f-4a56-a599-68905929aaf7",
-          ""
-        ],
-        [
-          "solder_mask_bridge|137100000|26500000|dd5b9a39-05d9-4664-a7a3-35d000456f33|dbe54ae3-ae9e-4dfe-9715-22b9a61b1f1e",
-          ""
-        ],
-        [
-          "solder_mask_bridge|138000000|36100000|1ad606cc-5dc5-46a1-b150-de40c9074b0c|d8b88370-70ec-403e-b55a-eb6fd939daa8",
-          ""
-        ],
-        [
-          "solder_mask_bridge|152600000|26600000|c75f77c1-b376-49f5-bce8-2e1738ba9e8f|0898918e-9344-4a54-9d55-c4c57950d065",
-          ""
-        ],
-        [
-          "solder_mask_bridge|152600000|36100000|555c0840-350f-4a56-a599-68905929aaf7|2cc9c1d5-220e-4b07-a8bb-cd78d9e06f72",
+          "text_thickness|125100000|144800000|63e19617-0821-4883-9a03-d9773fedb795|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -140,11 +85,11 @@
       },
       "rule_severities": {
         "annular_width": "error",
-        "clearance": "warning",
+        "clearance": "error",
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "warning",
+        "courtyards_overlap": "error",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -155,10 +100,9 @@
         "footprint_filters_mismatch": "ignore",
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
-        "footprint_type_mismatch": "warning",
+        "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
-        "hole_near_hole": "error",
-        "hole_to_hole": "error",
+        "hole_to_hole": "warning",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -175,9 +119,9 @@
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
-        "npth_inside_courtyard": "ignore",
-        "padstack": "error",
-        "pth_inside_courtyard": "ignore",
+        "npth_inside_courtyard": "error",
+        "padstack": "warning",
+        "pth_inside_courtyard": "error",
         "shorting_items": "error",
         "silk_edge_clearance": "ignore",
         "silk_over_copper": "warning",
@@ -185,47 +129,42 @@
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
-        "text_height": "ignore",
+        "text_height": "warning",
         "text_on_edge_cuts": "error",
-        "text_thickness": "ignore",
+        "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "warning",
+        "track_not_centered_on_via": "ignore",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
-        "tuning_profile_track_geometries": "warning",
+        "tuning_profile_track_geometries": "ignore",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
-        "zone_has_empty_net": "error",
         "zones_intersect": "error"
       },
       "rules": {
-        "allow_blind_buried_vias": false,
-        "allow_microvias": false,
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.127,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.1,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.3,
-        "min_hole_to_hole": 0.35,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.5,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
-        "min_resolved_spokes": 1,
+        "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_height": 0.7,
+        "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
-        "min_via_annular_width": 0.05,
-        "min_via_diameter": 0.4,
-        "solder_mask_clearance": 0.0,
-        "solder_mask_min_width": 0.0,
+        "min_track_width": 0.127,
+        "min_via_annular_width": 0.04,
+        "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -275,17 +214,15 @@
       ],
       "track_widths": [
         0.0,
+        0.15,
         0.2,
-        0.254,
+        0.25,
         0.3,
         0.4,
         0.5,
-        0.6,
-        0.7,
+        0.75,
         1.0,
-        1.2,
-        1.5,
-        1.8
+        1.5
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -323,20 +260,15 @@
           "drill": 0.3
         },
         {
-          "diameter": 0.9,
-          "drill": 0.5
+          "diameter": 0.8,
+          "drill": 0.4
         },
         {
           "diameter": 1.0,
           "drill": 0.5
-        },
-        {
-          "diameter": 1.5,
-          "drill": 0.7
         }
       ],
-      "zones_allow_external_fillets": false,
-      "zones_use_no_outline": true
+      "zones_allow_external_fillets": false
     },
     "ipc2581": {
       "bom_rev": "",
@@ -365,72 +297,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "endpoint_off_grid|1282700|895350|08105a27-9e06-4e67-b0d0-2982eff5c3dd|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "pin_not_driven|1536700|876300|ddde3156-c261-4d12-ab54-373fa40bc00d|00000000-0000-0000-0000-000000000000|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/dc233d7b-e8a2-4b56-a3eb-98bc515b348e|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/dc233d7b-e8a2-4b56-a3eb-98bc515b348e|",
-        ""
-      ],
-      [
-        "pin_to_pin|1549400|1016000|daafa16b-17b1-4074-bd80-53ebda58b52e|cd568825-b29b-42a3-909e-d24cc1468e6c|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034",
-        ""
-      ],
-      [
-        "pin_to_pin|1549400|1041400|c2f7bec8-eb5a-4718-84e6-07cecff00b56|78e0202f-aff8-48c3-abb0-2a7063459a8f|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034",
-        ""
-      ],
-      [
-        "pin_to_pin|1549400|1066800|8969ae83-285e-49e7-98e9-2c64c5d3582c|6a114f20-f99f-44e5-8197-ad8b613015b3|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034",
-        ""
-      ],
-      [
-        "pin_to_pin|1549400|1092200|0595e44c-d292-479a-aec3-8df0dbcc26da|23f78c15-23f0-4750-89e8-47134c7d6510|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034",
-        ""
-      ],
-      [
-        "pin_to_pin|1549400|1143000|df71e41c-4322-4ebd-9134-ccfe2972bf2f|45e419d2-e5bd-4975-910b-b386258a39ca|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/34f704ec-275b-4a20-97af-9479c3af78d4",
-        ""
-      ],
-      [
-        "pin_to_pin|2159000|1041400|670801e5-4265-40dc-a0b5-59be6e4fdaf3|61d27478-e7ad-4caf-be5c-453401883ae1|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034",
-        ""
-      ],
-      [
-        "pin_to_pin|2159000|1092200|f57168cd-1a96-4b9f-b7d0-9a4b61b5fe40|8724b551-f1b7-47c4-9e93-cdb5ba0d17be|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034",
-        ""
-      ],
-      [
-        "pin_to_pin|2159000|1143000|ac3f95b2-434f-420f-b28a-9477936ae97b|a35906bc-e5ff-4538-a11c-e66bde2964b7|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034",
-        ""
-      ],
-      [
-        "power_pin_not_driven|1143000|508000|e086b23e-af8a-48ba-87dc-5da5e699d3cc|00000000-0000-0000-0000-000000000000|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61|",
-        ""
-      ],
-      [
-        "power_pin_not_driven|1193800|584200|07d8d020-70ee-4896-a797-0a423091b691|00000000-0000-0000-0000-000000000000|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/84d5e8f7-bda8-4f18-8ff8-1a8273c38b01|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/84d5e8f7-bda8-4f18-8ff8-1a8273c38b01|",
-        ""
-      ],
-      [
-        "power_pin_not_driven|1371600|1130300|f5b93720-e0e4-4245-ab87-16c53a6c762b|00000000-0000-0000-0000-000000000000|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/84d5e8f7-bda8-4f18-8ff8-1a8273c38b01|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/84d5e8f7-bda8-4f18-8ff8-1a8273c38b01|",
-        ""
-      ],
-      [
-        "power_pin_not_driven|1371600|1155700|f654069e-3d9e-479f-9775-4de6cec1ab1c|00000000-0000-0000-0000-000000000000|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/84d5e8f7-bda8-4f18-8ff8-1a8273c38b01|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/84d5e8f7-bda8-4f18-8ff8-1a8273c38b01|",
-        ""
-      ],
-      [
-        "power_pin_not_driven|1435100|508000|e086b23e-af8a-48ba-87dc-5da5e699d3cc|00000000-0000-0000-0000-000000000000|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61|",
-        ""
-      ],
-      [
-        "power_pin_not_driven|1549400|1003300|62e942fd-8348-489a-a4af-ef21d319fbfd|00000000-0000-0000-0000-000000000000|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/9d0ad236-240c-42bd-9e4a-79b0506e7ea9/3a0b6cee-28de-4cf4-a8a0-557e76ef8313|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/9d0ad236-240c-42bd-9e4a-79b0506e7ea9/3a0b6cee-28de-4cf4-a8a0-557e76ef8313|",
-        ""
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
@@ -607,10 +474,8 @@
     "rule_severities": {
       "bus_definition_conflict": "error",
       "bus_entry_needed": "error",
-      "bus_label_syntax": "error",
       "bus_to_bus_conflict": "error",
       "bus_to_net_conflict": "error",
-      "conflicting_netclasses": "error",
       "different_unit_footprint": "error",
       "different_unit_net": "error",
       "duplicate_reference": "error",
@@ -621,19 +486,18 @@
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
-      "global_label_dangling": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
       "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
-      "lib_symbol_issues": "ignore",
+      "lib_symbol_issues": "warning",
       "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
       "missing_unit": "warning",
-      "multiple_net_names": "ignore",
+      "multiple_net_names": "warning",
       "net_not_bus_member": "warning",
       "no_connect_connected": "warning",
       "no_connect_dangling": "warning",
@@ -668,8 +532,8 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
-        "diff_pair_gap": 0.25,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
@@ -684,6 +548,139 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.25,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HDMI",
+        "pcb_color": "rgba(200, 0, 255, 0.349)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HighPower",
+        "pcb_color": "rgba(255, 0, 0, 0.349)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 1.0,
+        "via_drill": 0.5,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Link",
+        "pcb_color": "rgba(0, 200, 120, 0.349)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(255, 128, 0, 0.349)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power5V",
+        "pcb_color": "rgba(255, 60, 0, 0.349)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.3,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB",
+        "pcb_color": "rgba(0, 160, 255, 0.349)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -691,18 +688,155 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Power5V",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "Power5V",
+        "pattern": "+5V_SEL"
+      },
+      {
+        "netclass": "Power5V",
+        "pattern": "/VBUS_USB"
+      },
+      {
+        "netclass": "Power5V",
+        "pattern": "/Power/VBUS_USB_F"
+      },
+      {
+        "netclass": "HighPower",
+        "pattern": "Net-(F2-Pad1)"
+      },
+      {
+        "netclass": "HighPower",
+        "pattern": "/Power/DC_FUSED"
+      },
+      {
+        "netclass": "HighPower",
+        "pattern": "/Power/VIN_PROT"
+      },
+      {
+        "netclass": "HighPower",
+        "pattern": "+5V_DC"
+      },
+      {
+        "netclass": "HighPower",
+        "pattern": "Net-(D2-K)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/Power/+5V_BUCK"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/USB-A/VBUS_A*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/USB/HUB_VD33"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/USB-A/HUB2_VD33"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/MCU */PGA_3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(D1-K)"
+      },
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/M_USB_D*"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/S_USB_D*"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/HUB2_UP_D*"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB/HUB_*_D?"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB/UC_D*"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB-A/P?_D?"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB-A/UA?_D?"
+      },
+      {
+        "netclass": "HDMI",
+        "pattern": "/M12_HV_CLK-_B0"
+      },
+      {
+        "netclass": "HDMI",
+        "pattern": "/M13_HV_CLK+_B1"
+      },
+      {
+        "netclass": "HDMI",
+        "pattern": "/M14_HV_D0-_G0"
+      },
+      {
+        "netclass": "HDMI",
+        "pattern": "/M15_HV_D0+_G1"
+      },
+      {
+        "netclass": "HDMI",
+        "pattern": "/M16_HV_D1-_R0"
+      },
+      {
+        "netclass": "HDMI",
+        "pattern": "/M17_HV_D1+_R1"
+      },
+      {
+        "netclass": "HDMI",
+        "pattern": "/M18_HV_D2-_HS"
+      },
+      {
+        "netclass": "HDMI",
+        "pattern": "/M19_HV_D2+_VS"
+      },
+      {
+        "netclass": "HDMI",
+        "pattern": "Net-(J4-*)"
+      },
+      {
+        "netclass": "Link",
+        "pattern": "/*_LK_*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(U10-LX)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
-      "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "gerbers/1_03",
-      "pos_files": "",
+      "plot": "",
       "specctra_dsn": "",
-      "step": "docs/1/04/fastbeta_hdmi.step",
-      "svg": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -713,7 +847,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "/Users/A2506402/Documents/GitHub/murmulator/CMZJ2.csv",
+    "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -735,27 +869,15 @@
           "show": true
         },
         {
-          "group_by": true,
-          "label": "Value",
-          "name": "Value",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Datasheet",
-          "name": "Datasheet",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Footprint",
-          "name": "Footprint",
-          "show": true
-        },
-        {
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
           "show": true
         },
         {
@@ -765,250 +887,34 @@
           "show": true
         },
         {
-          "group_by": false,
-          "label": "#",
-          "name": "${ITEM_NUMBER}",
-          "show": false
+          "group_by": true,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": true
         },
         {
-          "group_by": false,
-          "label": "Height",
-          "name": "Height",
-          "show": false
+          "group_by": true,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": true
         },
         {
-          "group_by": false,
-          "label": "LCSC",
-          "name": "LCSC",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_Name",
-          "name": "Manufacturer_Name",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_Part_Number",
-          "name": "Manufacturer_Part_Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Part Number",
-          "name": "Mouser Part Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Price/Stock",
-          "name": "Mouser Price/Stock",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Description",
-          "name": "Description",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Pins",
-          "name": "Sim.Pins",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Device",
-          "name": "Sim.Device",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "AliExpress",
-          "name": "AliExpress",
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
           "show": true
         },
         {
           "group_by": false,
-          "label": "Description_1",
-          "name": "Description_1",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Availability",
-          "name": "Availability",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Package",
-          "name": "Package",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Price",
-          "name": "Price",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Check_prices",
-          "name": "Check_prices",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MP",
-          "name": "MP",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SnapEDA_Link",
-          "name": "SnapEDA_Link",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MF",
-          "name": "MF",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "STANDARD",
-          "name": "STANDARD",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MAXIMUM_PACKAGE_HEIGHT",
-          "name": "MAXIMUM_PACKAGE_HEIGHT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer",
-          "name": "MANUFACTURER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PARTREV",
-          "name": "PARTREV",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Category",
-          "name": "Category",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Class",
-          "name": "Class",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Normal Temperature Frequency Tolerance",
-          "name": "Normal Temperature Frequency Tolerance",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Operating Temperature",
-          "name": "Operating Temperature",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Minimum Qty",
-          "name": "Minimum Qty",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Attrition Qty",
-          "name": "Attrition Qty",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Part",
-          "name": "Part",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Load Capacitance",
-          "name": "Load Capacitance",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Process",
-          "name": "Process",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Frequency",
-          "name": "Frequency",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Frequency Tolerance",
-          "name": "Frequency Tolerance",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Frequency Stability",
-          "name": "Frequency Stability",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Stock",
-          "name": "Stock",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Type",
-          "name": "Type",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Crystal Type",
-          "name": "Crystal Type",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "VERIFIER",
-          "name": "VERIFIER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "CREATOR",
-          "name": "CREATOR",
-          "show": false
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
         }
       ],
       "filter_string": "",
-      "group_symbols": false,
-      "include_excluded_from_bom": false,
-      "name": "",
+      "group_symbols": true,
+      "include_excluded_from_bom": true,
+      "name": "Default Editing",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -1041,34 +947,16 @@
     "meta": {
       "version": 1
     },
-    "net_format_name": "",
-    "ngspice": {
-      "fix_include_paths": true,
-      "fix_passive_vals": false,
-      "meta": {
-        "version": 0
-      },
-      "model_mode": 0,
-      "workbook_filename": ""
-    },
     "page_layout_descr_file": "",
-    "plot_directory": "docs/1/00/",
+    "plot_directory": "",
     "reuse_designators": true,
-    "space_save_all_events": true,
-    "spice_adjust_passive_values": false,
-    "spice_current_sheet_as_root": false,
-    "spice_external_command": "spice \"%I\"",
-    "spice_model_current_sheet_as_root": true,
-    "spice_save_all_currents": false,
-    "spice_save_all_dissipations": false,
-    "spice_save_all_voltages": false,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
         "filename": "frank_pga.kicad_sch",
         "name": "frank_pga",
-        "uuid": "8c0b3d8b-46d3-4173-ab1e-a61765f77d61"
+        "uuid": "31e29fe6-edab-47a0-8248-0000ea205779"
       }
     ],
     "used_designators": "",
@@ -1076,107 +964,75 @@
   },
   "sheets": [
     [
-      "8c0b3d8b-46d3-4173-ab1e-a61765f77d61",
+      "31e29fe6-edab-47a0-8248-0000ea205779",
       "frank_pga"
     ],
     [
-      "081a5e04-687c-4fb2-bc0d-c9727fe6592a",
-      "Boot Select"
+      "65fb73b9-6257-4af3-8b2f-444e72e73276",
+      "MCU"
     ],
     [
-      "84d5e8f7-bda8-4f18-8ff8-1a8273c38b01",
+      "be9f7e17-3433-4c2a-8934-455b7f44ac8d",
       "Power"
+    ],
+    [
+      "0fe8b3af-f825-4a4f-89a0-58daf93a9d4a",
+      "USB"
+    ],
+    [
+      "a913b74e-547a-466b-9c36-923b3d20274a",
+      "USB-A"
+    ],
+    [
+      "93e71249-a582-4d13-af15-91b2662fe9f8",
+      "HDMI"
+    ],
+    [
+      "b13805d2-06b0-44a9-a69d-0e3a74c2aa97",
+      "VGA"
+    ],
+    [
+      "2c4f3d61-a7e5-4577-a248-8f0ced99d1af",
+      "Micro SD"
+    ],
+    [
+      "809c2a40-9cad-4350-9404-dfca88a98ad8",
+      "Audio"
+    ],
+    [
+      "2ab8613a-de21-48bd-9d11-c5e1eec22403",
+      "TDA1387"
+    ],
+    [
+      "7c7c225a-a7ae-47be-8e22-aeb38a8545b2",
+      "Amplifier"
+    ],
+    [
+      "702c06bb-75b3-4be0-8d61-3ee3a4e07c12",
+      "ESP-01"
+    ],
+    [
+      "60e02e29-2de1-4bcd-8025-30ed890e8e25",
+      "RTC"
     ],
     [
       "97a78a4a-802b-4fc7-a9ff-6bfcff9e494b",
       "PS2"
     ],
     [
-      "db7ee8ad-4a3a-4b78-ab09-08d81d07a5e6",
-      "RP Reset"
-    ],
-    [
-      "d3cc5f3c-ca84-4301-8b9f-9aac9d9ad526",
-      "ESP Reset"
-    ],
-    [
-      "db853a64-9343-4a36-b5b8-71001392b936",
-      "HDMI"
-    ],
-    [
-      "dc233d7b-e8a2-4b56-a3eb-98bc515b348e",
-      "USB Hub"
-    ],
-    [
-      "34f704ec-275b-4a20-97af-9479c3af78d4",
-      "PGA2350"
-    ],
-    [
-      "184b1853-75ad-4368-84b4-1d08baefb3ce",
-      "USB Multiplexer"
-    ],
-    [
-      "cfb26b75-cbe0-41a5-9bd3-7624f34c9c9a",
-      "ESP01S"
+      "b6c39d76-eb7e-4c61-b2a0-b760a340fce7",
+      "Tape In"
     ],
     [
       "4a757472-d31b-4de2-83d0-6063efb556bd",
       "Composite"
-    ],
-    [
-      "3504beb8-2939-46b0-9c32-2648908a1056",
-      "Display"
-    ],
-    [
-      "101b4bd6-06a1-4cc1-900e-8806ee575034",
-      "Tape In"
-    ],
-    [
-      "9d0ad236-240c-42bd-9e4a-79b0506e7ea9",
-      "Audio"
-    ],
-    [
-      "dfdb40d1-6b7d-4a5b-ad0a-2259a10d95ae",
-      "PWM"
-    ],
-    [
-      "0dccd710-fd54-4e53-9f08-059759dd7a75",
-      "TDA"
-    ],
-    [
-      "3a0b6cee-28de-4cf4-a8a0-557e76ef8313",
-      "Amplifier"
-    ],
-    [
-      "c73a161a-f330-4d08-a0a4-5db9680cd5c1",
-      "Audio Multiplexer"
-    ],
-    [
-      "b085e7bf-95c6-4d62-b8ec-fd94d25a70e5",
-      "Gamepad 1"
-    ],
-    [
-      "c50ad372-63d4-4886-82fc-368d1bd37a5f",
-      "Gamepad 2"
-    ],
-    [
-      "dbf06091-211f-46b3-925d-d56e297fd0d1",
-      "Micro SD"
-    ],
-    [
-      "cc3b493c-84ed-45fe-8a9e-a3bf2d009620",
-      "USB Stacked"
-    ],
-    [
-      "522a66a4-10b2-43ba-99ce-6cab39134d52",
-      "VGA"
     ]
   ],
   "text_variables": {
-    "DATE": "2026-06-04",
-    "MODEL": "M2",
+    "DATE": "2026-11-14",
+    "MODEL": "PGA",
     "NAME": "FRANK PGA",
-    "VERSION": "1.03"
+    "VERSION": "1.00"
   },
   "tuning_profiles": {
     "meta": {

@@ -50,8 +50,12 @@ hidden_models() {
 # visible without dirtying the surface color.
 board_color() {
   case "$1" in
-    frank)      echo "#B30F0FD9" ;;  # red
     frank_pga)  echo "#101418F2" ;;  # near-black, slight cool bias to cancel copper warm tint
+    frank_pga2) echo "#123C8EE6" ;;  # dark blue
+    frank_mini) echo "#0F8A3CD9" ;;  # PCB green
+    frank_nano) echo "#B30F0FD9" ;;  # red
+    frank_next2) echo "#101418F2" ;; # near-black, flagship finish
+    frank)      echo "#B30F0FD9" ;;  # red
     minifrank)  echo "#0F8A3CD9" ;;  # PCB green
     microfrank) echo "#0F8A3CD9" ;;
     nyx)        echo "#0F8A3CD9" ;;  # PCB green
@@ -76,6 +80,8 @@ board_color() {
 board_finish() {
   case "$1" in
     frank_pga)  echo "Immersion silver" ;;
+    frank_pga2) echo "Immersion silver" ;;  # keep dark blue neutral
+    frank_next2) echo "Immersion silver" ;; # flagship, matches near-black mask
     megafrank)  echo "Immersion silver" ;;  # keep dark blue neutral, no gold tint
     turbosound) echo "Immersion silver" ;;  # keep purple clean
     frank_next) echo "Immersion silver" ;;  # flagship, matches near-black mask
@@ -338,10 +344,10 @@ for pcb_src in "$HARDWARE_DIR"/*/*.kicad_pcb; do
   echo "Rendering ${board} (isometric, zoom ${zoom}, rotate ${rotate})..."
   render "$pcb" "$OUT_DIR/$board-iso.png" "top" "$rotate" 1 "$zoom"
 
-  # FRANK PGA also gets a larger "hero" render used as the website's
+  # FRANK Next also gets a larger "hero" render used as the website's
   # main-page splash. Same camera, just rendered at HERO_WIDTH x
   # HERO_HEIGHT.
-  if [ "$board" = "frank_next" ]; then
+  if [ "$board" = "frank_next2" ]; then
     echo "Rendering ${board} (isometric hero, ${HERO_WIDTH}x${HERO_HEIGHT})..."
     render "$pcb" "$OUT_DIR/$board-iso-hero.png" "top" "$rotate" 1 "$zoom" \
       "$HERO_WIDTH" "$HERO_HEIGHT"

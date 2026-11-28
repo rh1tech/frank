@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "cdd2a391-1976-4cac-9945-b5ac5a2a87f4")
+	(uuid "dc6d54e5-1bce-46c9-9ffd-e76b10dfbcb1")
 	(paper "A4")
 	(title_block
 		(title "${NAME}")
@@ -10,6 +10,7 @@
 		(rev "${VERSION}")
 		(company "Mikhail Matveev")
 		(comment 1 "https://github.com/rh1tech/frank")
+		(comment 2 "Block code: TP")
 	)
 	(lib_symbols
 		(symbol "FRANK:+3V3"
@@ -993,7 +994,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 0 0 0)
 					(length 7.62)
 					(name "A"
@@ -1011,7 +1012,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 0 -2.54 0)
 					(length 7.62)
 					(name "G-*A"
@@ -1029,7 +1030,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 0 -5.08 0)
 					(length 7.62)
 					(name "B"
@@ -1047,7 +1048,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 0 -7.62 0)
 					(length 7.62)
 					(name "H=*B"
@@ -1065,7 +1066,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 0 -10.16 0)
 					(length 7.62)
 					(name "C"
@@ -1083,7 +1084,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 0 -12.7 0)
 					(length 7.62)
 					(name "I=*C"
@@ -1119,7 +1120,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 60.96 -15.24 180)
 					(length 7.62)
 					(name "J=*D"
@@ -1137,7 +1138,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 60.96 -12.7 180)
 					(length 7.62)
 					(name "D14"
@@ -1155,7 +1156,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 60.96 -10.16 180)
 					(length 7.62)
 					(name "K=*E"
@@ -1173,7 +1174,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 60.96 -7.62 180)
 					(length 7.62)
 					(name "E"
@@ -1191,7 +1192,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 60.96 -5.08 180)
 					(length 7.62)
 					(name "L=*F"
@@ -1209,7 +1210,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 60.96 -2.54 180)
 					(length 7.62)
 					(name "F"
@@ -1909,7 +1910,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "019bb726-3e18-48aa-9e3d-a59fed7ef649")
-		(property "Reference" "R42"
+		(property "Reference" "R50"
 			(at 119.634 105.156 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2212,8 +2213,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "R42")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "R50")
 					(unit 1)
 				)
 			)
@@ -2231,7 +2232,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18fe2694-2cd3-4f21-a45b-81a920310064")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR212"
 			(at 140.97 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2291,8 +2292,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "#PWR091")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "#PWR212")
 					(unit 1)
 				)
 			)
@@ -2310,7 +2311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22e66cae-d0bf-49dd-9723-38ac5ca9aa2a")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR213"
 			(at 226.06 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2370,8 +2371,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "#PWR096")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "#PWR213")
 					(unit 1)
 				)
 			)
@@ -2389,7 +2390,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2da75c39-1813-4be0-a8fd-3f0522215927")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR214"
 			(at 226.06 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2449,8 +2450,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "#PWR095")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "#PWR214")
 					(unit 1)
 				)
 			)
@@ -2468,7 +2469,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c44f6b9-07c1-4018-bb29-2596ca428f45")
-		(property "Reference" "U9"
+		(property "Reference" "U5"
 			(at 185.42 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2798,8 +2799,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "U9")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -2817,7 +2818,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c2d9611-ebc1-40c5-b23a-bb8c4931d232")
-		(property "Reference" "J10"
+		(property "Reference" "J2"
 			(at 72.8981 101.4003 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2839,7 +2840,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "FRANK:AudioJack_3.5mm_PJ320D"
+		(property "Footprint" "FRANK:AudioJack_3.5mm_PJ320D_TapeIn"
 			(at 80.01 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3163,8 +3164,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "J10")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -3181,7 +3182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "618f6250-b79a-456f-83ba-f5951dc9d651")
-		(property "Reference" "C19"
+		(property "Reference" "C16"
 			(at 222.25 92.456 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3192,7 +3193,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 50V"
 			(at 214.63 91.948 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3431,8 +3432,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "C19")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -3450,7 +3451,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66d6be56-1cd2-40ff-8938-02db4ea95541")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR215"
 			(at 218.44 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3509,8 +3510,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "#PWR092")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "#PWR215")
 					(unit 1)
 				)
 			)
@@ -3528,7 +3529,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a33a5a7-dc40-45d5-9346-a5e73b26252a")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR216"
 			(at 91.44 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3588,8 +3589,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "#PWR090")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "#PWR216")
 					(unit 1)
 				)
 			)
@@ -3606,7 +3607,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6afc18aa-b89c-47b3-bfac-bbed7c96e0b0")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR217"
 			(at 215.9 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3665,8 +3666,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "#PWR093")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "#PWR217")
 					(unit 1)
 				)
 			)
@@ -3684,7 +3685,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2288cc4-3a5f-40a8-8c78-b523d89f524c")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR218"
 			(at 226.06 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3744,8 +3745,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "#PWR094")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "#PWR218")
 					(unit 1)
 				)
 			)
@@ -3762,7 +3763,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a508c4bd-8407-46fe-8f4a-0a662909daed")
-		(property "Reference" "C18"
+		(property "Reference" "C15"
 			(at 118.999 91.3384 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3773,7 +3774,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 50V"
 			(at 118.999 89.027 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4067,8 +4068,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "C18")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -4085,7 +4086,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc341e43-e60b-404c-8c49-fff00a3b56ce")
-		(property "Reference" "R41"
+		(property "Reference" "R47"
 			(at 119.634 97.536 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4388,8 +4389,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "R41")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -4406,7 +4407,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5bc66db-a0d5-4ad8-b9a9-401b5b34aa40")
-		(property "Reference" "R43"
+		(property "Reference" "R52"
 			(at 119.634 112.776 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4709,8 +4710,8 @@
 		)
 		(instances
 			(project "frank_pga"
-				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/101b4bd6-06a1-4cc1-900e-8806ee575034"
-					(reference "R43")
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/b6c39d76-eb7e-4c61-b2a0-b760a340fce7"
+					(reference "R52")
 					(unit 1)
 				)
 			)
