@@ -6,7 +6,7 @@
 
 FRANK Nano — самый маленький FRANK: RP2350A с 16 МБ флеш-памяти и 8 МБ PSRAM на плате 42 × 35 мм, с HDMI (изображение и звук), слотом microSD и двумя портами USB-C. Один порт питает и прошивает плату, другой — хост USB для клавиатуры или геймпада, который ведёт PIO RP2350.
 
-- **Размер платы:** 42,0 × 35,0 мм, 2 слоя
+- **Размер платы:** 42,0 × 35,0 мм, 4 слоя
 - **Проект KiCad:** [`hardware/frank_nano/`](../hardware/frank_nano)
 - **Гербер-файлы:** [`hardware/frank_nano/gerbers/`](../hardware/frank_nano/gerbers/) (`frank_nano_1_00.zip`, с файлами BOM и расстановки для JLCPCB)
 - **BOM, схема в PDF, сборочный чертёж:** [`hardware/frank_nano/docs/1/00/`](../hardware/frank_nano/docs/)

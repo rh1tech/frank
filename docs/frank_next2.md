@@ -10,7 +10,7 @@ This is revision B (2.00). Revision A (1.xx), with an ESP8266 and a CH343P conso
 
 > **Status:** the 2.00 PCB is in fabrication. No rev B board has been built and tested yet.
 
-- **PCB size:** 99.0 × 54.0 mm, 2 layers
+- **PCB size:** 99.0 × 54.0 mm, 4 layers
 - **KiCad project:** [`hardware/frank_next2/`](../hardware/frank_next2)
 - **Gerbers:** [`hardware/frank_next2/gerbers/`](../hardware/frank_next2/gerbers/) (`frank_next2_2_00.zip`)
 - **BOM, schematics PDF, assembly drawing:** [`hardware/frank_next2/docs/2/00/`](../hardware/frank_next2/docs/)

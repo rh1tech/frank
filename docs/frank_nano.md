@@ -6,7 +6,7 @@
 
 FRANK Nano is the smallest FRANK: an RP2350A with 16 MB flash and 8 MB PSRAM on a 42 × 35 mm board, with HDMI (picture and sound), a microSD slot and two USB-C ports. One port powers and flashes the board; the other is a USB host for a keyboard or a gamepad, driven by the RP2350's PIO.
 
-- **PCB size:** 42.0 × 35.0 mm, 2 layers
+- **PCB size:** 42.0 × 35.0 mm, 4 layers
 - **KiCad project:** [`hardware/frank_nano/`](../hardware/frank_nano)
 - **Gerbers:** [`hardware/frank_nano/gerbers/`](../hardware/frank_nano/gerbers/) (`frank_nano_1_00.zip`, with JLCPCB BOM and placement files)
 - **BOM, schematics PDF, assembly drawing:** [`hardware/frank_nano/docs/1/00/`](../hardware/frank_nano/docs/)

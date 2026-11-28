@@ -10,7 +10,7 @@ FRANK Next — флагман: два кристалла RP2350 на одной 
 
 > **Состояние:** плата 2.00 в производстве. Ни одна плата ревизии B ещё не собрана и не проверена.
 
-- **Размер платы:** 99,0 × 54,0 мм, 2 слоя
+- **Размер платы:** 99,0 × 54,0 мм, 4 слоя
 - **Проект KiCad:** [`hardware/frank_next2/`](../hardware/frank_next2)
 - **Гербер-файлы:** [`hardware/frank_next2/gerbers/`](../hardware/frank_next2/gerbers/) (`frank_next2_2_00.zip`)
 - **BOM, схема в PDF, сборочный чертёж:** [`hardware/frank_next2/docs/2/00/`](../hardware/frank_next2/docs/)

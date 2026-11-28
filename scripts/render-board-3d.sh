@@ -53,8 +53,8 @@ board_color() {
     frank_pga)  echo "#101418F2" ;;  # near-black (every PGA board), slight cool bias to cancel copper warm tint
     frank_pga2) echo "#101418F2" ;;  # near-black: every PGA board is black
     frank_mini) echo "#0F8A3CD9" ;;  # PCB green: every 4-layer board is green
-    frank_nano) echo "#B30F0FD9" ;;  # red
-    frank_next2) echo "#101418F2" ;; # near-black, flagship finish
+    frank_nano) echo "#0F8A3CD9" ;;  # PCB green: 4 layers
+    frank_next2) echo "#0F8A3CD9" ;; # PCB green: 4 layers
     frank)      echo "#B30F0FD9" ;;  # red
     minifrank)  echo "#0F8A3CD9" ;;  # PCB green
     microfrank) echo "#0F8A3CD9" ;;
@@ -81,7 +81,6 @@ board_finish() {
   case "$1" in
     frank_pga)  echo "Immersion silver" ;;
     frank_pga2) echo "Immersion silver" ;;  # matches near-black mask
-    frank_next2) echo "Immersion silver" ;; # flagship, matches near-black mask
     megafrank)  echo "Immersion silver" ;;  # keep dark blue neutral, no gold tint
     turbosound) echo "Immersion silver" ;;  # keep purple clean
     frank_next) echo "Immersion silver" ;;  # flagship, matches near-black mask
