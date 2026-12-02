@@ -1199,12 +1199,12 @@
 	)
 	(text "ESP-01 plugs into a 2x4 2.54mm female socket (footprint ESP-01S).\nUART (megafrank M2): GP38 (UART1 TX, aux) -> ESP RX, ESP TX -> GP39 (UART1 RX, aux).\nRP2350 can flash the ESP: GP24 -> 1K -> GPIO0, GP23 -> 1K -> GPIO2, GP36 -> JP2 -> RST (close JP2 to let the RP reset the ESP).\nButtons still work: ESP Boot (GPIO0 low) + ESP Reset. Pull-ups keep normal boot while the RP2350 pins float.\n  100u + 10u + 100n near the socket for TX bursts."
 		(exclude_from_sim no)
-		(at 162.56 199.39 0)
+		(at 293.37 264.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left top)
+			(justify right top)
 		)
 		(uuid "494320cb-4a25-4611-8890-693d2056ab56")
 	)
@@ -2101,7 +2101,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4781bc38-f745-4d6a-8cea-7f3f840f3633")
-		(property "Reference" "R53"
+		(property "Reference" "R42"
 			(at 247.65 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2164,7 +2164,7 @@
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "R53")
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -2258,7 +2258,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b2ed2d8-b1f2-4e85-9085-625707e26c2f")
-		(property "Reference" "R49"
+		(property "Reference" "R37"
 			(at 255.27 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2321,7 +2321,7 @@
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "R49")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -2338,7 +2338,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b32a7ff-b37f-4be0-a9e5-a97c43110e1c")
-		(property "Reference" "R46"
+		(property "Reference" "R34"
 			(at 255.27 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2401,7 +2401,7 @@
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "R46")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -2507,7 +2507,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 144.78 119.69 0)
+			(at 139.3 123.19 270)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2571,7 +2571,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68ed4651-b99c-4535-bae3-9eedb922dcb8")
-		(property "Reference" "R48"
+		(property "Reference" "R36"
 			(at 127 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2634,7 +2634,7 @@
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "R48")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -2651,26 +2651,26 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e3a3f8a-67a8-4f74-8b7a-2dda66f44833")
-		(property "Reference" "U6"
-			(at 149.86 109.22 0)
+		(property "Reference" "U7"
+			(at 154.3 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "ESP-01 socket"
-			(at 149.86 111.76 0)
+			(at 154.3 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "FRANK:ESP-01S"
@@ -2732,7 +2732,7 @@
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "U6")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -2749,7 +2749,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ac292fd-3cef-43c1-8006-32a975826b35")
-		(property "Reference" "R51"
+		(property "Reference" "R38"
 			(at 114.3 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2812,7 +2812,7 @@
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "R51")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -2981,7 +2981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5d6fd7c-e883-496e-b2c8-864902bf8616")
-		(property "Reference" "C20"
+		(property "Reference" "C25"
 			(at 292.1 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3044,7 +3044,7 @@
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "C20")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -3061,7 +3061,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1cae546-6883-4d6b-8553-7059e795146f")
-		(property "Reference" "C17"
+		(property "Reference" "C22"
 			(at 306.07 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3124,7 +3124,7 @@
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "C17")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -3751,7 +3751,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3fa7d5a-74a7-4e48-9641-6cecd34a677c")
-		(property "Reference" "R54"
+		(property "Reference" "R48"
 			(at 234.95 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3814,7 +3814,7 @@
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "R54")
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -3832,7 +3832,7 @@
 		(dnp no)
 		(uuid "e980d292-f61c-4dde-87e2-08f3e889a518")
 		(property "Reference" "S2"
-			(at 266.7 167.64 0)
+			(at 266.7 168.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3842,7 +3842,7 @@
 			)
 		)
 		(property "Value" "ESP Boot"
-			(at 266.7 170.18 0)
+			(at 266.7 170.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4015,7 +4015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffb176c8-8834-4d52-b992-c1f0830c1c93")
-		(property "Reference" "C13"
+		(property "Reference" "C18"
 			(at 279.4 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4078,7 +4078,7 @@
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "C13")
+					(reference "C18")
 					(unit 1)
 				)
 			)
