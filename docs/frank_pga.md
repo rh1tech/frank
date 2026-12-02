@@ -6,26 +6,28 @@
 
 FRANK PGA puts every output FRANK has on one two-layer board you can solder by hand. The compute is a [Pimoroni PGA2350](https://shop.pimoroni.com/products/pga2350): an RP2350B module with 16 MB flash and 8 MB PSRAM on a 64-pin grid, ideally in a socket so it can be swapped. The pinout is M2, so firmware built for M2 runs on it.
 
-This is the 2-layer design (1.00). The first FRANK PGA, a 4-layer board, is in [frank-archive](https://github.com/rh1tech/frank-archive/tree/main/frank_pga).
+This is the 2-layer design, rev B (2.00). The first FRANK PGA, a 4-layer board, is in [frank-archive](https://github.com/rh1tech/frank-archive/tree/main/frank_pga).
 
-- **PCB size:** 100.0 × 85.0 mm, 2 layers
+- **PCB size:** 100.0 × 95.0 mm, 2 layers
 - **KiCad project:** [`hardware/frank_pga/`](../hardware/frank_pga)
-- **Gerbers:** [`hardware/frank_pga/gerbers/`](../hardware/frank_pga/gerbers/) (`frank_pga_1_00.zip`)
-- **BOM, schematics PDF, assembly drawing:** [`hardware/frank_pga/docs/1/00/`](../hardware/frank_pga/docs/)
+- **Gerbers:** [`hardware/frank_pga/gerbers/`](../hardware/frank_pga/gerbers/) (`frank_pga_2_00.zip`)
+- **BOM, schematics PDF, assembly drawing:** [`hardware/frank_pga/docs/2/00/`](../hardware/frank_pga/docs/)
 
 ## What's on the board
 
 | Subsystem | Parts | Notes |
 |-----------|-------|-------|
 | Compute | Pimoroni PGA2350 (RP2350B, 16 MB flash, 8 MB PSRAM) | In a PGA socket or soldered |
-| Video | HDMI, VGA (DE-15) and composite (RCA) | All from GPIO12–19: a firmware picks one |
+| Video | HDMI, VGA (DE-15) and composite (RCA) | HDMI and VGA share GPIO12–19 (a firmware picks one); composite is one pin, GPIO30 |
 | Audio | TDA1387T I²S DAC, LM358 output stage | 3.5 mm line out; HDMI audio |
-| Storage | microSD, SPI | GPIO4–7 |
+| Storage | microSD | SPI on GPIO4–7 (M2) and, wired in parallel, 4-bit SDIO on GPIO40, 41, 43–46; 10K pull-ups on CMD and DAT0–3 |
 | PS/2 | Mini-DIN 6, TXS0104 level shifter | Keyboard and mouse on one socket (use a Y-splitter for both) |
 | USB | 74HC4052 USB multiplexer, MW7211A four-port hub, four USB-A ports | CH217K current limit and USBLC6 ESD on every port |
 | WiFi | ESP-01 / ESP-01S socket | UART on GPIO38/39, reset GPIO36 |
+| RS232 | MAX232, IDC-10 header for a DB9 bracket cable | On the ESP-01 UART pins: fit the ESP-01 or use RS232, not both at once. TX, RX, RTS, CTS; DTR held on |
 | Clock | DS3231MZ RTC with a CR1220 backup cell | I²C on GPIO28/29 |
 | Tape | 3.5 mm input, CD4069 shaper | GPIO22 |
+| Expansion | 2×6 pin header, 2.54 mm | Nine free GPIOs, 3.3 V, GND, VBUS |
 | Power | USB-C, or 9–12 V DC through an MP1584 buck; SY8089 3.3 V buck | SMAJ15A surge protection, polyfuses, power switch |
 
 ## Connectors and controls
@@ -39,6 +41,8 @@ This is the 2-layer design (1.00). The first FRANK PGA, a 4-layer board, is in [
 | Mini-DIN 6 | PS/2 keyboard and mouse |
 | 3.5 mm × 2 | Line out; tape input |
 | UART, DEBUG | JST-SH: the RP2350's UART and SWD |
+| RS232 | IDC-10 box header, pin n = DB9 pin n (DTK/Intel-style bracket cable) |
+| EXPANSION | 2×6 header: 1 3.3 V, 2 GND, 3–11 GPIO20, 21, 26, 27, 31, 32, 33, 34, 35, 12 VBUS |
 | USB MODE | The RP2350's USB to the hub (host) or to the USB-C socket (device, for flashing) |
 | POWER | Power switch |
 | RP BOOT, RP Reset | BOOTSEL and reset of the PGA2350 |
@@ -51,15 +55,21 @@ This is the 2-layer design (1.00). The first FRANK PGA, a 4-layer board, is in [
 |------|----------|
 | 0, 1 | PS/2 mouse clock, data (UART0 TX/RX on the UART header when the mouse is unused) |
 | 2, 3 | PS/2 keyboard clock, data |
-| 4–7 | microSD DAT0, CS (DAT3), CLK, CMD |
+| 4–7 | microSD DAT0, CS (DAT3), CLK, CMD (SPI) |
 | 9–11 | I²S DATA, BCLK, LRCK |
-| 12–19 | HDMI, VGA (R, G, B, sync) or composite |
+| 12–19 | HDMI or VGA (R, G, B, sync) |
+| 20, 21, 26, 27, 31–35 | Expansion header |
 | 22 | Tape input |
-| 23, 24, 36 | ESP-01 GPIO2, GPIO0, reset |
+| 23, 24, 36 | ESP-01 GPIO2, GPIO0, reset; 23 is also the RS232 RTS (UART1) |
 | 25 | Blue LED |
 | 28, 29 | I²C SDA, SCL (DS3231) |
-| 38, 39 | ESP-01 RX, TX |
+| 30 | Composite video |
+| 38, 39 | ESP-01 RX, TX; RS232 TX, RX (UART1 TX/RX on the aux pin function) |
+| 40, 41 | microSD SDIO CLK, CMD |
+| 42 | RS232 CTS (UART1) |
+| 43–46 | microSD SDIO DAT0–3 |
 | 47 | PSRAM (on the module) |
+| 8, 37 | Free |
 
 ## Building it
 
@@ -73,4 +83,4 @@ Every part is hand-solderable. Start with the smallest parts and the ICs (USB mu
 
 ## Firmware
 
-Build for frank-sdk board **M2**. The ESP-01 socket takes an ESP-01S with [frank-netcard](https://github.com/rh1tech/frank-netcard) for networking.
+Build for frank-sdk board **M2**. GPIO38/39 are UART1 TX/RX only through the RP2350 aux pin function (function 11): select it with `UART_FUNCSEL_NUM(uart1, pin)`, not `GPIO_FUNC_UART`. For 4-bit SD, a driver uses GPIO40–46 and must leave GPIO4–7 as inputs, and the other way round. The ESP-01 socket takes an ESP-01S with [frank-netcard](https://github.com/rh1tech/frank-netcard) for networking.
