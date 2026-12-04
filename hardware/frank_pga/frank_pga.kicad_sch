@@ -1696,7 +1696,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "FRANK PGA - one PGA2350 (RP2350B), M2 pinout (same GPIO map as megafrank).\n\nGP0/1  PS/2 mouse CLK/DATA (PS) - shared with J10 UART header (UART0 TX/RX); open JP1 to drop the mouse pull-ups when J10 is used\nGP2/3  PS/2 keyboard CLK/DATA (PS)\nGP4-7  Micro SD, SPI (SD); 4-bit SDIO in parallel on GP40 CLK, GP41 CMD, GP43-46 DAT0-3          GP9-11  TDA1387 I2S (AU)\nGP12-19  HDMI + VGA (HV, shared)          GP30  composite video, one pin (CV)\nGP22  Tape in (TP)            GP25  status LED (LD1)\nGP23/24  ESP GPIO2/GPIO0 via 1K, GP36 ESP RST via JP (ES)   GP38/39  UART1 (aux) <-> ESP-01 RX/TX (ES)\nRS232 (RS) on the ESP pins: MAX232, GP38 TX, GP39 RX, GP23 RTS, GP42 CTS (all UART1) -> J7 IDC-10 (DB9 bracket). Use either the ESP-01 or RS232.\nGP28/29  I2C0 DS3231 RTC (RT)\nGP20, 21, 26, 27, 31-35 -> J6 expansion header (EX). GP8, 37 free.  GP47 = PSRAM CS inside PGA2350.\nUSB: 74HC4052 switches the RP2350 USB between USB-C (PC/debug) and the MW7211A hub -> two double USB-A (4 ports)."
+	(text "FRANK PGA - one PGA2350 (RP2350B), M2 pinout (same GPIO map as megafrank).\n\nGP0/1  PS/2 mouse CLK/DATA (PS) - shared with J10 UART header (UART0 TX/RX); open JP1 to drop the mouse pull-ups when J10 is used\nGP2/3  PS/2 keyboard CLK/DATA (PS)\nGP4-7  Micro SD, SPI (SD); 4-bit SDIO in parallel on GP40 CLK, GP41 CMD, GP43-46 DAT0-3          GP9-11  TDA1387 I2S (AU)\nGP12-19  HDMI + VGA (HV, shared)          GP30  composite video, one pin (CV)\nGP22  Tape in (TP)            GP25  status LED (LD1)\nGP23/24  ESP GPIO2/GPIO0 via 1 kΩ, GP36 ESP RST via JP (ES)   GP38/39  UART1 (aux) <-> ESP-01 RX/TX (ES)\nRS232 (RS) on the ESP pins: MAX232, GP38 TX, GP39 RX, GP23 RTS, GP42 CTS (all UART1) -> J7 IDC-10 (DB9 bracket). Use either the ESP-01 or RS232.\nGP28/29  I2C0 DS3231 RTC (RT)\nGP20, 21, 26, 27, 31-35 -> J6 expansion header (EX). GP8, 37 free.  GP47 = PSRAM CS inside PGA2350.\nUSB: 74HC4052 switches the RP2350 USB between USB-C (PC/debug) and the MW7211A hub -> two double USB-A (4 ports)."
 		(exclude_from_sim no)
 		(at 294.64 256.54 0)
 		(effects
@@ -4599,14 +4599,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 297.18 113.99 0)
-			(hide yes)
+			(at 300.99 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -4675,7 +4675,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "100 Ω"
 			(at 294.64 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4687,6 +4687,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 295.91 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
 			(at 295.91 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -4962,6 +4973,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C160389"
+			(at 289.56 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 289.56 110.49 0)
 			(hide yes)
@@ -5043,6 +5065,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C84259"
+			(at 295.91 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 295.91 207.01 0)
 			(hide yes)
@@ -5101,7 +5134,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10 kΩ"
 			(at 181.61 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5113,6 +5146,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 179.07 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
 			(at 179.07 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5181,7 +5225,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10 kΩ"
 			(at 173.99 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5193,6 +5237,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 171.45 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
 			(at 171.45 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5412,7 +5467,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10 kΩ"
 			(at 189.23 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5424,6 +5479,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 186.69 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
 			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5568,7 +5634,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10 kΩ"
 			(at 196.85 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5580,6 +5646,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 194.31 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
 			(at 194.31 132.08 0)
 			(hide yes)
 			(show_name no)

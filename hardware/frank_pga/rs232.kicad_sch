@@ -1870,7 +1870,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "RS232 port on the ESP-01 pins (block RS). Fit the ESP-01 or use RS232, not both at once.\nGP38 (UART1 TX, aux) -> T1IN -> J7.3 TXD    J7.2 RXD -> R1IN -> R1OUT -> D3 -> GP39 (UART1 RX, aux)\nGP23 (UART1 RTS) -> T2IN -> J7.7 RTS        J7.8 CTS -> R2IN -> R2OUT -> D2 -> GP42 (UART1 CTS)\nMAX232 runs from VBUS (5 V). Its 5 V outputs only pull low through Schottky D3/D2 \n(Vf about 0.3 V keeps the low level under the RP2350 0.8 V VIL); R53/R41 (4.7K) pull up to 3V3.\nIdle (nothing plugged in) R1OUT/R2OUT sit high, so the diodes are off and the ESP-01 lines are free.\nJ7: IDC-10 box header for a DB9 bracket cable, pad n = DB9 pin n (same pinout as the old MiniFRANK gamepad header).\nDTR (4) is held on by R2 from V+ (about +8 V); DCD (1), DSR (6), RI (9) and pin 10 are unused.\nWorks straight to a modem (DCE) and through a null-modem cable to a PC (DTE)."
+	(text "RS232 port on the ESP-01 pins (block RS). Fit the ESP-01 or use RS232, not both at once.\nGP38 (UART1 TX, aux) -> T1IN -> J7.3 TXD    J7.2 RXD -> R1IN -> R1OUT -> D3 -> GP39 (UART1 RX, aux)\nGP23 (UART1 RTS) -> T2IN -> J7.7 RTS        J7.8 CTS -> R2IN -> R2OUT -> D2 -> GP42 (UART1 CTS)\nMAX232 runs from VBUS (5 V). Its 5 V outputs only pull low through Schottky D3/D2 \n(Vf about 0.3 V keeps the low level under the RP2350 0.8 V VIL); R53/R41 (4.7 kΩ) pull up to 3V3.\nIdle (nothing plugged in) R1OUT/R2OUT sit high, so the diodes are off and the ESP-01 lines are free.\nJ7: IDC-10 box header for a DB9 bracket cable, pad n = DB9 pin n (same pinout as the old MiniFRANK gamepad header).\nDTR (4) is held on by R2 from V+ (about +8 V); DCD (1), DSR (6), RI (9) and pin 10 are unused.\nWorks straight to a modem (DCE) and through a null-modem cable to a PC (DTE)."
 		(exclude_from_sim no)
 		(at 173.99 172.72 0)
 		(effects
@@ -2799,7 +2799,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7K"
+		(property "Value" "4.7 kΩ"
 			(at 127 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2811,6 +2811,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 124.46 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
 			(at 124.46 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2890,6 +2901,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:SOP-16_P1.27mm"
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45119"
 			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3013,14 +3035,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 163.83 91.44 0)
-			(hide yes)
+			(at 163.83 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -3089,7 +3111,18 @@
 				)
 			)
 		)
-		(property "Value" "1u 50V"
+		(property "Value" "1 µF 50 V"
+			(at 88.9 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "1 µF"
 			(at 88.9 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3100,6 +3133,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 88.9 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
 			(at 88.9 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3168,7 +3212,18 @@
 				)
 			)
 		)
-		(property "Value" "1u 50V"
+		(property "Value" "1 µF 50 V"
+			(at 88.9 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "1 µF"
 			(at 88.9 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3179,6 +3234,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 88.9 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
 			(at 88.9 127 0)
 			(hide yes)
 			(show_name no)
@@ -3247,7 +3313,18 @@
 				)
 			)
 		)
-		(property "Value" "1u 50V"
+		(property "Value" "1 µF 50 V"
+			(at 88.9 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "1 µF"
 			(at 88.9 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3258,6 +3335,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
 			(at 88.9 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3446,7 +3534,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C191023"
 			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3536,7 +3624,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C191023"
 			(at 157.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3584,7 +3672,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100 nF 50 V"
+			(at 195.58 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 nF"
 			(at 195.58 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3596,6 +3696,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 193.04 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 193.04 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3818,7 +3929,18 @@
 				)
 			)
 		)
-		(property "Value" "1u 50V"
+		(property "Value" "1 µF 50 V"
+			(at 88.9 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "1 µF"
 			(at 88.9 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3829,6 +3951,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 88.9 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
 			(at 88.9 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3897,7 +4030,7 @@
 				)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1 kΩ"
 			(at 190.5 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3908,6 +4041,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 190.5 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
 			(at 190.5 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3977,7 +4121,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7K"
+		(property "Value" "4.7 kΩ"
 			(at 172.72 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3989,6 +4133,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 170.18 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
 			(at 170.18 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4222,6 +4377,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:IDC-Header_2x05_P2.54mm_Vertical"
+			(at 228.6 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2977596"
 			(at 228.6 93.98 0)
 			(hide yes)
 			(show_name no)

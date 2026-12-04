@@ -582,7 +582,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "One-pin composite video, as on FRANK fastbeta M1: GP30 -> 75R -> RCA, 470p to GND."
+	(text "One-pin composite video, as on FRANK fastbeta M1: GP30 -> 75 Ω -> RCA, 470 pF to GND."
 		(exclude_from_sim no)
 		(at 171.45 181.61 0)
 		(effects
@@ -877,7 +877,7 @@
 				)
 			)
 		)
-		(property "Value" "75R"
+		(property "Value" "75 Ω"
 			(at 152.4 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -888,6 +888,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 146.05 90.678 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20638"
 			(at 146.05 90.678 90)
 			(hide yes)
 			(show_name no)
@@ -968,7 +979,19 @@
 				(justify right)
 			)
 		)
-		(property "Value" "470p 50V"
+		(property "Value" "470 pF 50 V"
+			(at 154.94 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Capacitance" "470 pF"
 			(at 154.94 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)

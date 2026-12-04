@@ -12,6 +12,145 @@
 		(comment 2 "M = MCU GPIO (single PGA2350)")
 	)
 	(lib_symbols
+		(symbol "FRANK:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "FRANK:C"
 			(pin_numbers
 				(hide yes)
@@ -2189,7 +2328,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "PGA2350: RP2350B + 16MB flash + 8MB PSRAM (PSRAM CS = GP47 on the module; leave GP47 free).\nModule is fed from VBUS (5V); its own 3V3 regulator powers the RP2350.\nRUN pull-up goes to the module's own 3V3 (pin 59) so RUN never back-feeds an unpowered module.\nDEBUG: JST-SH 3 pin, same pinout as FRANK PGA2 / Core2 (1 SWDIO, 2 GND, 3 SWCLK).\nPlace C (10u + 100n) close to the VBUS pin of the module."
+	(text "PGA2350: RP2350B + 16MB flash + 8MB PSRAM (PSRAM CS = GP47 on the module; leave GP47 free).\nModule is fed from VBUS (5V); its own 3V3 regulator powers the RP2350.\nRUN pull-up goes to the module's own 3V3 (pin 59) so RUN never back-feeds an unpowered module.\nDEBUG: JST-SH 3 pin, same pinout as FRANK PGA2 / Core2 (1 SWDIO, 2 GND, 3 SWCLK).\nPlace C (10 µF + 100 nF) close to the VBUS pin of the module."
 		(exclude_from_sim no)
 		(at 294.64 264.16 0)
 		(effects
@@ -3685,8 +3824,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 213.36 178.76 0)
-			(hide yes)
+			(at 213.36 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3869,14 +4007,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 307.34 141.93 0)
-			(hide yes)
+			(at 311.15 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -4359,14 +4497,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 297.18 164.79 0)
-			(hide yes)
+			(at 300.99 161.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -4436,8 +4574,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 223.52 178.76 0)
-			(hide yes)
+			(at 223.52 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4513,14 +4650,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 307.34 121.61 0)
-			(hide yes)
+			(at 311.15 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -4589,7 +4726,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u 16V"
+		(property "Value" "10 µF 16 V"
+			(at 130.81 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "10 µF"
 			(at 130.81 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4601,6 +4750,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 128.27 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1713"
 			(at 128.27 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4669,7 +4829,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100 nF 50 V"
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 nF"
 			(at 143.51 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4681,6 +4853,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 140.97 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 140.97 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4902,14 +5085,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 281.94 141.93 0)
-			(hide yes)
+			(at 278.13 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -4979,8 +5162,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 218.44 178.76 0)
-			(hide yes)
+			(at 218.44 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5056,14 +5238,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 281.94 121.61 0)
-			(hide yes)
+			(at 278.13 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -5132,7 +5314,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10 kΩ"
 			(at 157.48 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5144,6 +5326,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 154.94 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
 			(at 154.94 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5396,8 +5589,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 228.6 178.76 0)
-			(hide yes)
+			(at 228.6 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5494,6 +5686,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C160389"
+			(at 289.56 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 289.56 161.29 0)
 			(hide yes)
@@ -5533,4 +5736,181 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "FRANK:R")
+		(at 248.92 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "f041624f-af16-40fc-973a-ecf7f31a128d")
+		(property "Reference" "R89"
+			(at 251.45999999999998 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 251.45999999999998 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 248.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor; optional pull-up on GP47 (PGA2350 PSRAM CS), do not populate by default"
+			(at 248.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 248.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25f4887b-546b-4851-bb98-4e2153affad8")
+		)
+		(pin "2"
+			(uuid "3db2cae1-7205-4bee-b9de-ed5d5b3ef7e8")
+		)
+		(instances
+			(project "frank_pga"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/65fb73b9-6257-4af3-8b2f-444e72e73276"
+					(reference "R89")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:+3V3")
+		(at 248.92 171.45 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c5d44b8-9916-4dd0-8699-987fbbe0966b")
+		(property "Reference" "#PWR0901"
+			(at 248.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 252.73 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fcd107b-40ae-493d-b1a1-a8cc2ed6a156")
+		)
+		(instances
+			(project "frank_pga"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/65fb73b9-6257-4af3-8b2f-444e72e73276"
+					(reference "#PWR0901")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 248.92 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4db7bb49-b3e9-447f-ab7e-1f378580f7a9")
+	)
+
 )

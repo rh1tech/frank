@@ -1202,7 +1202,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(property "Footprint" "FRANK:SOT-23-6"
 				(at 1.27 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2251,7 +2251,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "MW7211A hub (upstream from the 74HC4052 on the USB sheet) drives all four ports: two stacked SS-52100-004 (J14 = hub P0/P1, J12 = hub P2/P3).\nEach port: CH217K current-limited switch (as dino_z80) + USBLC6 ESD behind the pins. Red LED = over-current on any port (shared USB_OC).\nPower budget: 4 ports x 0.5A = 2A on top of ~0.8A for the rest (CH217K limit ~0.6A per port, R = 100K).\nOn USB-C power the whole board is limited to 1.5A (F1 hold)."
+	(text "MW7211A hub (upstream from the 74HC4052 on the USB sheet) drives all four ports: two stacked SS-52100-004 (J14 = hub P0/P1, J12 = hub P2/P3).\nEach port: CH217K current-limited switch (as dino_z80) + USBLC6 ESD behind the pins. Red LED = over-current on any port (shared USB_OC).\nPower budget: 4 ports x 0.5A = 2A on top of ~0.8A for the rest (CH217K limit ~0.6A per port, R = 100 kΩ).\nOn USB-C power the whole board is limited to 1.5A (F1 hold)."
 		(exclude_from_sim no)
 		(at 466.09 388.62 0)
 		(effects
@@ -4300,7 +4300,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100u 10V"
+		(property "Value" "100 µF 10 V"
+			(at 347.98 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 µF"
 			(at 347.98 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4312,6 +4324,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_1206_3216Metric"
+			(at 345.44 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7432784"
 			(at 345.44 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -4380,7 +4403,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "100 kΩ"
 			(at 401.32 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4392,6 +4415,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 398.78 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17407"
 			(at 398.78 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -4537,14 +4571,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 309.88 200.35 0)
-			(hide yes)
+			(at 313.69 196.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -4917,7 +4951,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "100 kΩ"
 			(at 331.47 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4929,6 +4963,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 328.93 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17407"
 			(at 328.93 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -5150,14 +5195,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 290.83 79.7 0)
-			(hide yes)
+			(at 294.64 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -5227,14 +5272,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 309.88 290.52 0)
-			(hide yes)
+			(at 313.69 287.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -5303,7 +5348,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "100 kΩ"
 			(at 331.47 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5315,6 +5360,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 328.93 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17407"
 			(at 328.93 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -5460,14 +5516,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 309.88 321 0)
-			(hide yes)
+			(at 313.69 317.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -5537,14 +5593,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 287.02 318.46 0)
-			(hide yes)
+			(at 283.21 314.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -5625,6 +5681,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:SOT-23-6"
+			(at 184.15 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7519"
 			(at 184.15 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -5717,6 +5784,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:SOT-23-6"
+			(at 219.71 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7519"
 			(at 219.71 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -5898,7 +5976,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "22 Ω"
 			(at 279.4 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5910,6 +5988,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 276.86 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17561"
 			(at 276.86 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5951,83 +6040,6 @@
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/a913b74e-547a-466b-9c36-923b3d20274a"
 					(reference "R84")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "FRANK:GND")
-		(at 233.68 313.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4548efd3-31e5-4f1e-b0d6-5050880e64b8")
-		(property "Reference" "#PWR261"
-			(at 233.68 318.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 233.68 317.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 233.68 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.68 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 233.68 313.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eb88bc2a-fecc-49cb-af6e-0dd733443fe5")
-		)
-		(instances
-			(project "frank_pga"
-				(path "/31e29fe6-edab-47a0-8248-0000ea205779/a913b74e-547a-466b-9c36-923b3d20274a"
-					(reference "#PWR261")
 					(unit 1)
 				)
 			)
@@ -6227,6 +6239,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7462749"
+			(at 298.45 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 298.45 194.31 0)
 			(hide yes)
@@ -6307,6 +6330,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:SOT-23-6"
+			(at 298.45 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7462749"
 			(at 298.45 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -6407,6 +6441,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7462749"
+			(at 298.45 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 298.45 314.96 0)
 			(hide yes)
@@ -6477,7 +6522,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "22 Ω"
 			(at 304.8 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6489,6 +6534,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 302.26 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17561"
 			(at 302.26 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -6831,7 +6887,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100 nF 50 V"
+			(at 365.76 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 nF"
 			(at 365.76 321.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6843,6 +6911,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 363.22 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 363.22 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -6911,7 +6990,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "100 kΩ"
 			(at 331.47 290.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6923,6 +7002,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 328.93 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17407"
 			(at 328.93 289.56 0)
 			(hide yes)
 			(show_name no)
@@ -7068,14 +7158,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 287.02 167.33 0)
-			(hide yes)
+			(at 283.21 163.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -7166,6 +7256,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7519"
+			(at 184.15 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 184.15 106.68 0)
 			(hide yes)
@@ -7236,7 +7337,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "22 Ω"
 			(at 292.1 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7248,6 +7349,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 289.56 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17561"
 			(at 289.56 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7469,14 +7581,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 309.88 169.87 0)
-			(hide yes)
+			(at 313.69 166.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -7621,7 +7733,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "22 Ω"
 			(at 317.5 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7633,6 +7745,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 314.96 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17561"
 			(at 314.96 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -7777,7 +7900,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "22 Ω"
 			(at 317.5 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7789,6 +7912,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 314.96 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17561"
 			(at 314.96 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8009,7 +8143,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u 16V"
+		(property "Value" "4.7 µF 16 V"
+			(at 365.76 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "4.7 µF"
 			(at 365.76 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8021,6 +8167,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 363.22 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1746"
 			(at 363.22 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8089,7 +8246,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100 nF 50 V"
+			(at 378.46 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 nF"
 			(at 378.46 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8101,6 +8270,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 375.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 375.92 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8169,7 +8349,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100u 10V"
+		(property "Value" "100 µF 10 V"
+			(at 347.98 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 µF"
 			(at 347.98 290.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8181,6 +8373,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_1206_3216Metric"
+			(at 345.44 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7432784"
 			(at 345.44 289.56 0)
 			(hide yes)
 			(show_name no)
@@ -8269,6 +8472,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C84256"
+			(at 411.48 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 411.48 200.66 0)
 			(hide yes)
@@ -8328,14 +8542,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 290.83 77.16 0)
-			(hide yes)
+			(at 294.64 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -8404,7 +8618,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100 nF 50 V"
+			(at 349.25 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 nF"
 			(at 349.25 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8416,6 +8642,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 346.71 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 346.71 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8484,7 +8721,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100u 10V"
+		(property "Value" "100 µF 10 V"
+			(at 347.98 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 µF"
 			(at 347.98 321.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8496,6 +8745,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_1206_3216Metric"
+			(at 345.44 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7432784"
 			(at 345.44 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -9021,14 +9281,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 287.02 197.81 0)
-			(hide yes)
+			(at 283.21 194.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -9097,7 +9357,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u 16V"
+		(property "Value" "1 µF 16 V"
+			(at 335.28 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "1 µF"
 			(at 335.28 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9109,6 +9381,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 332.74 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C24123"
 			(at 332.74 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -9329,7 +9612,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100 nF 50 V"
+			(at 365.76 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 nF"
 			(at 365.76 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9341,6 +9636,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 363.22 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 363.22 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -9388,83 +9694,6 @@
 		)
 	)
 	(symbol
-		(lib_id "FRANK:GND")
-		(at 228.6 193.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c7ee56ae-fd7f-4284-a966-12622c33feab")
-		(property "Reference" "#PWR141"
-			(at 228.6 198.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 228.6 196.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 193.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ec8ee19f-57c7-428d-9d16-451657794c93")
-		)
-		(instances
-			(project "frank_pga"
-				(path "/31e29fe6-edab-47a0-8248-0000ea205779/a913b74e-547a-466b-9c36-923b3d20274a"
-					(reference "#PWR141")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "FRANK:C")
 		(at 345.44 168.91 0)
 		(unit 1)
@@ -9486,7 +9715,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100u 10V"
+		(property "Value" "100 µF 10 V"
+			(at 347.98 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 µF"
 			(at 347.98 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9498,6 +9739,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_1206_3216Metric"
+			(at 345.44 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7432784"
 			(at 345.44 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -9539,83 +9791,6 @@
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/a913b74e-547a-466b-9c36-923b3d20274a"
 					(reference "C51")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "FRANK:GND")
-		(at 228.6 313.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c81b7eed-f9fb-4ba5-ae12-7550307682e9")
-		(property "Reference" "#PWR260"
-			(at 228.6 318.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 228.6 317.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 313.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ff430ee-fc3c-4982-ba49-626c735193ee")
-		)
-		(instances
-			(project "frank_pga"
-				(path "/31e29fe6-edab-47a0-8248-0000ea205779/a913b74e-547a-466b-9c36-923b3d20274a"
-					(reference "#PWR260")
 					(unit 1)
 				)
 			)
@@ -9745,14 +9920,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 287.02 287.98 0)
-			(hide yes)
+			(at 283.21 284.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -9876,83 +10051,6 @@
 		)
 	)
 	(symbol
-		(lib_id "FRANK:GND")
-		(at 233.68 193.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "de4a53ed-f1f4-4262-846e-6b70f604c3cd")
-		(property "Reference" "#PWR143"
-			(at 233.68 198.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 233.68 196.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 233.68 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.68 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 233.68 193.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "da25c7cb-f486-41b4-824e-fbce65491b2b")
-		)
-		(instances
-			(project "frank_pga"
-				(path "/31e29fe6-edab-47a0-8248-0000ea205779/a913b74e-547a-466b-9c36-923b3d20274a"
-					(reference "#PWR143")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "FRANK:R")
 		(at 289.56 243.84 0)
 		(unit 1)
@@ -9974,7 +10072,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "22 Ω"
 			(at 292.1 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9986,6 +10084,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 289.56 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17561"
 			(at 289.56 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -10150,6 +10259,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7462749"
+			(at 298.45 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 298.45 284.48 0)
 			(hide yes)
@@ -10220,7 +10340,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "22 Ω"
 			(at 304.8 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10232,6 +10352,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 302.26 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17561"
 			(at 302.26 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -10300,7 +10431,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "100 kΩ"
 			(at 331.47 321.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10312,6 +10443,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 328.93 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17407"
 			(at 328.93 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -10456,7 +10598,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100 nF 50 V"
+			(at 365.76 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 nF"
 			(at 365.76 290.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10468,6 +10622,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 363.22 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 363.22 289.56 0)
 			(hide yes)
 			(show_name no)
@@ -10536,7 +10701,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "22 Ω"
 			(at 279.4 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10548,6 +10713,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 276.86 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17561"
 			(at 276.86 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -10638,6 +10814,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7519"
+			(at 219.71 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 219.71 106.68 0)
 			(hide yes)
@@ -10708,7 +10895,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100 nF 50 V"
+			(at 365.76 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Capacitance" "100 nF"
 			(at 365.76 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10720,6 +10919,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
+			(at 363.22 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 363.22 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -10864,7 +11074,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1 kΩ"
 			(at 414.02 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10876,6 +11086,17 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 411.48 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
 			(at 411.48 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10922,4 +11143,37 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 228.6 193.04) (xy 233.68 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2982d16a-4ccd-455a-9f65-3955aa6c2bab")
+	)
+	(junction
+		(at 231.14 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c97f7be-20fd-40b8-9775-f5ff1e469a92")
+	)
+	(wire
+		(pts
+			(xy 228.6 313.69) (xy 233.68 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ea94703-e325-4647-83d9-804e1ee5335c")
+	)
+	(junction
+		(at 231.14 313.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6799675-803e-4cc7-a807-86637729a445")
+	)
+
 )
