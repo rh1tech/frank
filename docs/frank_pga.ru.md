@@ -6,12 +6,12 @@
 
 FRANK PGA собирает все выходы FRANK на одной двухслойной плате, которую можно спаять вручную. Вычислитель — [Pimoroni PGA2350](https://shop.pimoroni.com/products/pga2350): модуль RP2350B с 16 МБ флеш-памяти и 8 МБ PSRAM на 64-контактной матрице, лучше всего в панельке, чтобы его можно было менять. Раскладка выводов — M2, поэтому прошивки для M2 на ней работают.
 
-Это двухслойная версия, ревизия B (2.00). Первый FRANK PGA, четырёхслойный, лежит в [frank-archive](https://github.com/rh1tech/frank-archive/tree/main/frank_pga).
+Это двухслойная версия, ревизия C (3.00). В ревизии C гнездо ESP-01 из ревизии B заменено радиомодулем Raspberry Pi RM2 (Wi-Fi и Bluetooth), поэтому у RS232 теперь свои выводы. Первый FRANK PGA, четырёхслойный, лежит в [frank-archive](https://github.com/rh1tech/frank-archive/tree/main/frank_pga).
 
 - **Размер платы:** 100,0 × 95,0 мм, 2 слоя
 - **Проект KiCad:** [`hardware/frank_pga/`](../hardware/frank_pga)
-- **Гербер-файлы:** [`hardware/frank_pga/gerbers/`](../hardware/frank_pga/gerbers/) (`frank_pga_2_00.zip`)
-- **BOM, схема в PDF, сборочный чертёж:** [`hardware/frank_pga/docs/2/00/`](../hardware/frank_pga/docs/)
+- **Гербер-файлы:** [`hardware/frank_pga/gerbers/`](../hardware/frank_pga/gerbers/) (`frank_pga_3_00.zip`)
+- **BOM, схема в PDF, сборочный чертёж:** [`hardware/frank_pga/docs/3/00/`](../hardware/frank_pga/docs/)
 
 ## Что на плате
 
@@ -23,8 +23,8 @@ FRANK PGA собирает все выходы FRANK на одной двухс�
 | Накопитель | microSD | SPI на GPIO4–7 (M2) и параллельно 4-битный SDIO на GPIO40, 41, 43–46; подтяжки 10K на CMD и DAT0–3 |
 | PS/2 | Mini-DIN 6, преобразователь уровней TXS0104 | Клавиатура и мышь на одном гнезде (для обеих — разветвитель) |
 | USB | Мультиплексор USB 74HC4052, четырёхпортовый хаб MW7211A, четыре порта USB-A | Ограничение тока CH217K и защита USBLC6 на каждом порту |
-| WiFi | Гнездо ESP-01 / ESP-01S | UART на GPIO38/39, сброс — GPIO36 |
-| RS232 | MAX232, разъём IDC-10 под кабель-планку DB9 | На выводах UART ESP-01: ставьте ESP-01 или используйте RS232, не одновременно. TX, RX, RTS, CTS; DTR всегда включён |
+| Wi-Fi, Bluetooth | Raspberry Pi RM2 (CYW43439, Wi-Fi 4 и Bluetooth 5.2) | gSPI как на Pico 2 W: CLK — GPIO24, DATA — GPIO36, CS — GPIO37, WL_ON — GPIO8; зелёный светодиод на GPIO0 модуля RM2 |
+| RS232 | MAX232, разъём IDC-10 под кабель-планку DB9 | UART1: TX — GPIO38, RX — GPIO39, RTS — GPIO23, CTS — GPIO42; DTR всегда включён |
 | Часы | RTC DS3231MZ с батарейкой CR1220 | I²C на GPIO28/29 |
 | Магнитофон | Вход 3,5 мм, формирователь CD4069 | GPIO22 |
 | Расширение | Штыревой разъём 2×6, 2,54 мм | Девять свободных GPIO, 3,3 В, GND, VBUS |
@@ -41,13 +41,12 @@ FRANK PGA собирает все выходы FRANK на одной двухс�
 | Mini-DIN 6 | PS/2-клавиатура и мышь |
 | 3,5 мм × 2 | Линейный выход; магнитофонный вход |
 | UART, DEBUG | JST-SH: UART и SWD RP2350 |
-| RS232 | Разъём IDC-10 в кожухе, контакт n = контакт n DB9 (кабель-планка типа DTK/Intel) |
+| RS232 | Разъём IDC-10 в кожухе, контакт n = контакт n DB9, если шлейф обжат прямо на IDC-разъём DB9 (планка типа DTK). Планка для COM-разъёма материнской платы (1 DCD, 2 RXD, 3 TXD, …) распаяна иначе и не подходит |
 | EXPANSION | Разъём 2×6: 1 — 3,3 В, 2 — GND, 3–11 — GPIO20, 21, 26, 27, 31, 32, 33, 34, 35, 12 — VBUS |
 | USB MODE | USB RP2350 — на хаб (хост) или на гнездо USB-C (устройство, для прошивки) |
 | POWER | Выключатель питания |
 | RP BOOT, RP Reset | BOOTSEL и сброс PGA2350 |
-| ESP Boot, ESP Reset | Режим загрузки и сброс ESP-01 |
-| Перемычки | Mouse PU (подтяжки мыши), ESP RST, USB Debug, Force On |
+| Перемычки | Mouse PU (подтяжки мыши), USB Debug, Force On |
 
 ## Карта GPIO
 
@@ -56,20 +55,22 @@ FRANK PGA собирает все выходы FRANK на одной двухс�
 | 0, 1 | PS/2-мышь: такт, данные (UART0 TX/RX на разъёме UART, если мышь не нужна) |
 | 2, 3 | PS/2-клавиатура: такт, данные |
 | 4–7 | microSD: DAT0, CS (DAT3), CLK, CMD (SPI) |
+| 8 | WL_ON модуля RM2 (включение Wi-Fi и Bluetooth) |
 | 9–11 | I²S: DATA, BCLK, LRCK |
 | 12–19 | HDMI или VGA (R, G, B, синхро) |
 | 20, 21, 26, 27, 31–35 | Разъём расширения |
 | 22 | Магнитофонный вход |
-| 23, 24, 36 | ESP-01: GPIO2, GPIO0, сброс; 23 — также RTS RS232 (UART1) |
+| 23 | RTS RS232 (UART1) |
+| 24 | gSPI CLK модуля RM2 |
 | 25 | Синий светодиод |
 | 28, 29 | I²C SDA, SCL (DS3231) |
 | 30 | Композитное видео |
-| 38, 39 | ESP-01: RX, TX; RS232: TX, RX (UART1 TX/RX через вспомогательную функцию вывода) |
+| 36, 37 | gSPI DATA, CS модуля RM2 |
+| 38, 39 | RS232: TX, RX (UART1 TX/RX через вспомогательную функцию вывода) |
 | 40, 41 | microSD SDIO: CLK, CMD |
 | 42 | CTS RS232 (UART1) |
 | 43–46 | microSD SDIO: DAT0–3 |
 | 47 | PSRAM (на модуле) |
-| 8, 37 | Свободны |
 
 ## Сборка
 
@@ -83,4 +84,4 @@ FRANK PGA собирает все выходы FRANK на одной двухс�
 
 ## Прошивки
 
-Собирайте под плату frank-sdk **M2**. GPIO38/39 работают как UART1 TX/RX только через вспомогательную функцию вывода RP2350 (функция 11): выбирайте её через `UART_FUNCSEL_NUM(uart1, pin)`, а не `GPIO_FUNC_UART`. Для 4-битного SD драйвер использует GPIO40–46 и оставляет GPIO4–7 входами, и наоборот. В гнездо ESP-01 ставится ESP-01S с [frank-netcard](https://github.com/rh1tech/frank-netcard) для работы с сетью.
+Собирайте под плату frank-sdk **M2**. GPIO38/39 работают как UART1 TX/RX только через вспомогательную функцию вывода RP2350 (функция 11): выбирайте её через `UART_FUNCSEL_NUM(uart1, pin)`, а не `GPIO_FUNC_UART`. Для 4-битного SD драйвер использует GPIO40–46 и оставляет GPIO4–7 входами, и наоборот. Для RM2 соберите драйвер CYW43 с `CYW43_DEFAULT_PIN_WL_DATA_OUT`, `_DATA_IN` и `_HOST_WAKE` = 36, `_CLOCK` = 24, `_CS` = 37 и `_REG_ON` = 8 (PIO-gSPI из pico-sdk, база GPIO 16) и уменьшите делитель частоты PIO, если RP2350 разогнан.

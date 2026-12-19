@@ -9,7 +9,7 @@
 		(date "${DATE}")
 		(rev "${VERSION}")
 		(company "FRANK PGA")
-		(comment 2 "Nets: <M|S><GPIO>_<block>_<signal>. Blocks: PS SD AU HV TP ES RT LD CV RS EX")
+		(comment 2 "Nets: <M|S><GPIO>_<block>_<signal>. Blocks: PS SD AU HV TP RF RT LD CV RS EX; no GPIO nets: PW power, US USB-C/mux, UA USB-A, MCU module")
 	)
 	(lib_symbols
 		(symbol "FRANK:+3V3"
@@ -1696,7 +1696,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "FRANK PGA - one PGA2350 (RP2350B), M2 pinout (same GPIO map as megafrank).\n\nGP0/1  PS/2 mouse CLK/DATA (PS) - shared with J10 UART header (UART0 TX/RX); open JP1 to drop the mouse pull-ups when J10 is used\nGP2/3  PS/2 keyboard CLK/DATA (PS)\nGP4-7  Micro SD, SPI (SD); 4-bit SDIO in parallel on GP40 CLK, GP41 CMD, GP43-46 DAT0-3          GP9-11  TDA1387 I2S (AU)\nGP12-19  HDMI + VGA (HV, shared)          GP30  composite video, one pin (CV)\nGP22  Tape in (TP)            GP25  status LED (LD1)\nGP23/24  ESP GPIO2/GPIO0 via 1 kΩ, GP36 ESP RST via JP (ES)   GP38/39  UART1 (aux) <-> ESP-01 RX/TX (ES)\nRS232 (RS) on the ESP pins: MAX232, GP38 TX, GP39 RX, GP23 RTS, GP42 CTS (all UART1) -> J7 IDC-10 (DB9 bracket). Use either the ESP-01 or RS232.\nGP28/29  I2C0 DS3231 RTC (RT)\nGP20, 21, 26, 27, 31-35 -> J6 expansion header (EX). GP8, 37 free.  GP47 = PSRAM CS inside PGA2350.\nUSB: 74HC4052 switches the RP2350 USB between USB-C (PC/debug) and the MW7211A hub -> two double USB-A (4 ports)."
+	(text "FRANK PGA - one PGA2350 (RP2350B), M2 pinout (same GPIO map as megafrank).\n\nGP0/1  PS/2 mouse CLK/DATA (PS) - shared with J10 UART header (UART0 TX/RX); open JP1 to drop the mouse pull-ups when J10 is used\nGP2/3  PS/2 keyboard CLK/DATA (PS)\nGP4-7  Micro SD, SPI (SD); 4-bit SDIO in parallel on GP40 CLK, GP41 CMD, GP43-46 DAT0-3          GP9-11  TDA1387 I2S (AU)\nGP12-19  HDMI + VGA (HV, shared)          GP30  composite video, one pin (CV)\nGP22  Tape in (TP)            GP25  status LED (LD1)\nGP24/36  RM2 Wi-Fi/BT gSPI CLK/DATA (PIO), GP37 RM2 CS, GP8 RM2 WL_ON (RF)\nRS232 (RS): MAX232, GP38 TX, GP39 RX, GP23 RTS, GP42 CTS (all UART1) -> J7 IDC-10 (DB9 bracket).\nGP28/29  I2C0 DS3231 RTC (RT)\nGP20, 21, 26, 27, 31-35 -> J6 expansion header (EX).  GP47 = PSRAM CS inside PGA2350.\nUSB: 74HC4052 switches the RP2350 USB between USB-C (PC/debug) and the MW7211A hub -> two double USB-A (4 ports)."
 		(exclude_from_sim no)
 		(at 294.64 256.54 0)
 		(effects
@@ -1707,7 +1707,7 @@
 		)
 		(uuid "9f484b5b-0c06-41a5-b953-3b9021291874")
 	)
-	(text "J6 expansion header (block EX):\n9 free GPIOs, +3V3, GND, VBUS.\nStill free, not on J6: GP8, 37.\nGP47 = PSRAM CS inside the PGA2350."
+	(text "J6 expansion header (block EX):\n9 free GPIOs, +3V3, GND, VBUS.\nGP47 = PSRAM CS inside the PGA2350."
 		(exclude_from_sim no)
 		(at 279.4 156.21 0)
 		(effects
@@ -1721,14 +1721,6 @@
 	(no_connect
 		(at 111.76 194.31)
 		(uuid "015563a6-75e0-4e8a-894c-ac671b902dbd")
-	)
-	(no_connect
-		(at 111.76 161.29)
-		(uuid "4f7f2a6d-9140-4cda-8a09-db3e7a499a49")
-	)
-	(no_connect
-		(at 111.76 87.63)
-		(uuid "660abb58-8a4f-4b53-a841-20be82f9e156")
 	)
 	(no_connect
 		(at 111.76 186.69)
@@ -1786,7 +1778,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 128.27) (xy 186.69 125.73)
+			(xy 181.61 128.27) (xy 181.61 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1886,7 +1878,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 128.27) (xy 179.07 125.73)
+			(xy 168.91 128.27) (xy 168.91 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2186,7 +2178,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 128.27) (xy 171.45 125.73)
+			(xy 156.21 128.27) (xy 156.21 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2223,6 +2215,16 @@
 			(type default)
 		)
 		(uuid "56f4f211-4a5a-476c-924c-19e2af2a79bb")
+	)
+	(wire
+		(pts
+			(xy 111.76 87.63) (xy 109.22 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59af172a-5c62-469b-8626-8abced153ded")
 	)
 	(wire
 		(pts
@@ -2313,16 +2315,6 @@
 			(type default)
 		)
 		(uuid "748fa6d4-4066-41dc-a90b-8205066e339d")
-	)
-	(wire
-		(pts
-			(xy 228.6 143.51) (xy 231.14 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "755a3707-6caf-4912-803a-ec1ac16a2ae2")
 	)
 	(wire
 		(pts
@@ -2493,6 +2485,16 @@
 			(type default)
 		)
 		(uuid "9b07194d-920d-4717-a63f-e3a72ddbe671")
+	)
+	(wire
+		(pts
+			(xy 111.76 161.29) (xy 109.22 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e0deea3-1568-46ee-8060-70ba890d5b28")
 	)
 	(wire
 		(pts
@@ -2726,7 +2728,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 135.89) (xy 186.69 138.43)
+			(xy 181.61 135.89) (xy 181.61 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2866,7 +2868,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 135.89) (xy 179.07 138.43)
+			(xy 168.91 135.89) (xy 168.91 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2976,7 +2978,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 135.89) (xy 171.45 138.43)
+			(xy 156.21 135.89) (xy 156.21 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3045,7 +3047,7 @@
 		(uuid "06e4c7cd-3edb-45f3-8020-d2f575cf0276")
 	)
 	(label "M3_PS_KB_DAT"
-		(at 179.07 138.43 270)
+		(at 168.91 138.43 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3104,7 +3106,7 @@
 		)
 		(uuid "1ad7f160-689f-450a-990f-6491f2312004")
 	)
-	(label "M24_ES_GPIO0"
+	(label "M37_RF_CS"
 		(at 228.6 140.97 180)
 		(effects
 			(font
@@ -3114,7 +3116,7 @@
 		)
 		(uuid "1b6f4044-c003-4eb5-b629-5910ef43208b")
 	)
-	(label "M39_ES_TX"
+	(label "M39_RS_RX"
 		(at 109.22 166.37 180)
 		(effects
 			(font
@@ -3184,7 +3186,7 @@
 		)
 		(uuid "24d4de94-dd3c-460b-9d19-878980eed636")
 	)
-	(label "M23_ES_GPIO2"
+	(label "M23_RS_RTS"
 		(at 179.07 102.87 180)
 		(effects
 			(font
@@ -3234,7 +3236,7 @@
 		)
 		(uuid "2dd87431-db6c-48f8-913b-559f79165d5a")
 	)
-	(label "M38_ES_RX"
+	(label "M38_RS_TX"
 		(at 109.22 163.83 180)
 		(effects
 			(font
@@ -3304,7 +3306,7 @@
 		)
 		(uuid "3bc3c654-9653-4035-aaef-89d073f0901a")
 	)
-	(label "M38_ES_RX"
+	(label "M24_RF_CLK"
 		(at 228.6 135.89 180)
 		(effects
 			(font
@@ -3375,7 +3377,7 @@
 		(uuid "4c55bb29-80d6-4bd2-b438-a6e1a5d9f15c")
 	)
 	(label "M0_PS_MS_CLK"
-		(at 186.69 138.43 270)
+		(at 181.61 138.43 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3385,7 +3387,7 @@
 		(uuid "4dc57863-2a39-44e9-aa9b-a98e728f75e1")
 	)
 	(label "PS_MS_PU"
-		(at 186.69 125.73 90)
+		(at 181.61 125.73 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3464,7 +3466,7 @@
 		)
 		(uuid "5ac642d1-ac75-48ba-bc89-89d210cbe8a8")
 	)
-	(label "M23_ES_GPIO2"
+	(label "M36_RF_DATA"
 		(at 228.6 138.43 180)
 		(effects
 			(font
@@ -3505,7 +3507,7 @@
 		(uuid "672608b1-de6c-4070-8d91-cbdacdb94a7b")
 	)
 	(label "M2_PS_KB_CLK"
-		(at 171.45 138.43 270)
+		(at 156.21 138.43 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3544,7 +3546,7 @@
 		)
 		(uuid "7330dafe-b3f2-49e9-85c1-4dcba03a64d6")
 	)
-	(label "M39_ES_TX"
+	(label "M8_RF_WLON"
 		(at 228.6 133.35 180)
 		(effects
 			(font
@@ -3623,16 +3625,6 @@
 			(justify right bottom)
 		)
 		(uuid "815d9076-e5d9-4597-839a-1907a5eb506f")
-	)
-	(label "M36_ES_RST"
-		(at 228.6 143.51 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "81af89dd-5578-4865-84ad-6ecb6f6df36f")
 	)
 	(label "M_USB_DP"
 		(at 109.22 189.23 180)
@@ -3754,7 +3746,7 @@
 		)
 		(uuid "9ba455af-6b42-4108-9917-67beb2569c80")
 	)
-	(label "M39_ES_TX"
+	(label "M39_RS_RX"
 		(at 179.07 100.33 180)
 		(effects
 			(font
@@ -3784,6 +3776,16 @@
 		)
 		(uuid "a0eed7c1-9ea4-409f-9529-f3cd4a65c399")
 	)
+	(label "M37_RF_CS"
+		(at 109.22 161.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a6329bbe-46d1-4830-a3aa-caa57ac5430f")
+	)
 	(label "M42_RS_CTS"
 		(at 179.07 105.41 180)
 		(effects
@@ -3794,7 +3796,7 @@
 		)
 		(uuid "a6ed6b03-bddc-4508-8956-39e04de8c458")
 	)
-	(label "M36_ES_RST"
+	(label "M36_RF_DATA"
 		(at 109.22 158.75 180)
 		(effects
 			(font
@@ -3824,7 +3826,7 @@
 		)
 		(uuid "addbdd21-1b1a-49aa-972d-f9f3a01aaaad")
 	)
-	(label "M38_ES_RX"
+	(label "M38_RS_TX"
 		(at 179.07 97.79 180)
 		(effects
 			(font
@@ -3974,7 +3976,7 @@
 		)
 		(uuid "c848d3c9-eda7-40ed-b3ae-84d83f50f5e8")
 	)
-	(label "M24_ES_GPIO0"
+	(label "M24_RF_CLK"
 		(at 109.22 128.27 180)
 		(effects
 			(font
@@ -4053,6 +4055,16 @@
 			(justify right bottom)
 		)
 		(uuid "e1a335d6-b99e-4065-9506-ed593bcc1620")
+	)
+	(label "M8_RF_WLON"
+		(at 109.22 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e766588f-cbc5-4d9c-b74e-5a419ebf6db5")
 	)
 	(label "M5_SD_DAT3"
 		(at 109.22 184.15 180)
@@ -4134,7 +4146,7 @@
 		)
 		(uuid "f85a72ba-7f37-4127-9951-649fdf1fd576")
 	)
-	(label "M23_ES_GPIO2"
+	(label "M23_RS_RTS"
 		(at 109.22 125.73 180)
 		(effects
 			(font
@@ -4196,7 +4208,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:+3V3")
-		(at 179.07 125.73 0)
+		(at 168.91 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4206,7 +4218,7 @@
 		(dnp no)
 		(uuid "14c4fb49-a35c-4aea-903d-0b92efbfecff")
 		(property "Reference" "#PWR231"
-			(at 179.07 130.73 0)
+			(at 168.91 130.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4217,7 +4229,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 179.07 122.23 0)
+			(at 168.91 122.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4227,7 +4239,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.07 125.73 0)
+			(at 168.91 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4238,7 +4250,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 125.73 0)
+			(at 168.91 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4249,7 +4261,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 125.73 0)
+			(at 168.91 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4697,17 +4709,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C17408"
-			(at 295.91 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 295.91 194.31 0)
 			(hide yes)
@@ -4721,6 +4722,17 @@
 		)
 		(property "Description" ""
 			(at 295.91 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 295.91 194.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4746,7 +4758,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:+3V3")
-		(at 171.45 125.73 0)
+		(at 156.21 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4756,7 +4768,7 @@
 		(dnp no)
 		(uuid "8cf1e3d9-835b-4724-96b5-9839cfd984df")
 		(property "Reference" "#PWR230"
-			(at 171.45 130.73 0)
+			(at 156.21 130.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4767,7 +4779,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 171.45 122.23 0)
+			(at 156.21 122.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4777,7 +4789,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 171.45 125.73 0)
+			(at 156.21 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4788,7 +4800,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 125.73 0)
+			(at 156.21 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4799,7 +4811,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 171.45 125.73 0)
+			(at 156.21 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4973,17 +4985,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C160389"
-			(at 289.56 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 289.56 110.49 0)
 			(hide yes)
@@ -4997,6 +4998,17 @@
 		)
 		(property "Description" ""
 			(at 289.56 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C160389"
+			(at 289.56 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5065,17 +5077,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C84259"
-			(at 295.91 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 295.91 207.01 0)
 			(hide yes)
@@ -5089,6 +5090,17 @@
 		)
 		(property "Description" ""
 			(at 295.91 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84259"
+			(at 295.91 207.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5114,7 +5126,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:R")
-		(at 179.07 132.08 0)
+		(at 168.91 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5124,7 +5136,7 @@
 		(dnp no)
 		(uuid "bf65c82b-d56c-4a9b-80df-88dcf68eabcf")
 		(property "Reference" "R50"
-			(at 181.61 130.81 0)
+			(at 171.45 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5135,7 +5147,7 @@
 			)
 		)
 		(property "Value" "10 kΩ"
-			(at 181.61 133.35 0)
+			(at 171.45 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5146,18 +5158,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
-			(at 179.07 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17414"
-			(at 179.07 132.08 0)
+			(at 168.91 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5168,7 +5169,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 132.08 0)
+			(at 168.91 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5179,7 +5180,18 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 132.08 0)
+			(at 168.91 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 168.91 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5205,7 +5217,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:R")
-		(at 171.45 132.08 0)
+		(at 156.21 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5215,7 +5227,7 @@
 		(dnp no)
 		(uuid "c00f5524-4a5a-4a41-b257-91b076c6cda2")
 		(property "Reference" "R49"
-			(at 173.99 130.81 0)
+			(at 158.75 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5226,7 +5238,7 @@
 			)
 		)
 		(property "Value" "10 kΩ"
-			(at 173.99 133.35 0)
+			(at 158.75 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5237,18 +5249,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
-			(at 171.45 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17414"
-			(at 171.45 132.08 0)
+			(at 156.21 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5259,7 +5260,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 132.08 0)
+			(at 156.21 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5270,7 +5271,18 @@
 			)
 		)
 		(property "Description" ""
-			(at 171.45 132.08 0)
+			(at 156.21 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 156.21 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5447,7 +5459,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:R")
-		(at 186.69 132.08 0)
+		(at 181.61 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5457,7 +5469,7 @@
 		(dnp no)
 		(uuid "d6a2d192-1cdc-402c-a753-680993e65786")
 		(property "Reference" "R51"
-			(at 189.23 130.81 0)
+			(at 184.15 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5468,7 +5480,7 @@
 			)
 		)
 		(property "Value" "10 kΩ"
-			(at 189.23 133.35 0)
+			(at 184.15 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5479,18 +5491,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
-			(at 186.69 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17414"
-			(at 186.69 132.08 0)
+			(at 181.61 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5501,7 +5502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 132.08 0)
+			(at 181.61 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5512,7 +5513,18 @@
 			)
 		)
 		(property "Description" ""
-			(at 186.69 132.08 0)
+			(at 181.61 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 181.61 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5559,7 +5571,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 173.03 162.56 0)
+			(at 173.03 160.655 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5656,17 +5668,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C17414"
-			(at 194.31 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 194.31 132.08 0)
 			(hide yes)
@@ -5680,6 +5681,17 @@
 		)
 		(property "Description" ""
 			(at 194.31 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 194.31 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6026,7 +6038,7 @@
 	)
 	(sheet
 		(at 231.14 93.98)
-		(size 30.48 17.78)
+		(size 30.48 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -6901,7 +6913,7 @@
 	)
 	(sheet
 		(at 231.14 130.81)
-		(size 30.48 15.24)
+		(size 30.48 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -6915,7 +6927,7 @@
 			(color 0 255 255 0.2)
 		)
 		(uuid "702c06bb-75b3-4be0-8d61-3ee3a4e07c12")
-		(property "Sheetname" "ESP-01"
+		(property "Sheetname" "RM2"
 			(at 231.14 130.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6926,8 +6938,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "esp01.kicad_sch"
-			(at 231.14 146.65 0)
+		(property "Sheetfile" "rm2.kicad_sch"
+			(at 231.14 144.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6938,7 +6950,7 @@
 				(justify left top)
 			)
 		)
-		(pin "M39_ES_TX" bidirectional
+		(pin "M8_RF_WLON" bidirectional
 			(at 231.14 133.35 180)
 			(uuid "6b94c423-0516-4d4e-a63a-2050819f5a6f")
 			(effects
@@ -6948,7 +6960,7 @@
 				(justify left)
 			)
 		)
-		(pin "M38_ES_RX" bidirectional
+		(pin "M24_RF_CLK" bidirectional
 			(at 231.14 135.89 180)
 			(uuid "05971a19-a61c-4178-bb15-164b9ff4c483")
 			(effects
@@ -6958,7 +6970,7 @@
 				(justify left)
 			)
 		)
-		(pin "M23_ES_GPIO2" bidirectional
+		(pin "M36_RF_DATA" bidirectional
 			(at 231.14 138.43 180)
 			(uuid "9227e8c7-15f2-4598-8b58-018e194133fc")
 			(effects
@@ -6968,19 +6980,9 @@
 				(justify left)
 			)
 		)
-		(pin "M24_ES_GPIO0" bidirectional
+		(pin "M37_RF_CS" bidirectional
 			(at 231.14 140.97 180)
 			(uuid "3e82f9b3-67cd-4f2a-b58d-82b72d4a4b29")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "M36_ES_RST" bidirectional
-			(at 231.14 143.51 180)
-			(uuid "b336cd04-5c79-487d-896f-cc53b2bb4bdd")
 			(effects
 				(font
 					(size 1.27 1.27)

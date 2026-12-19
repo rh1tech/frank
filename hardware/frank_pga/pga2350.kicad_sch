@@ -9,7 +9,7 @@
 		(date "${DATE}")
 		(rev "${VERSION}")
 		(company "FRANK PGA")
-		(comment 2 "M = MCU GPIO (single PGA2350)")
+		(comment 2 "Block code: MCU. M = MCU GPIO (single PGA2350)")
 	)
 	(lib_symbols
 		(symbol "FRANK:+3V3"
@@ -2339,6 +2339,12 @@
 		)
 		(uuid "65008668-19c7-42e8-b84a-aaf5beeaf143")
 	)
+	(junction
+		(at 248.92 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4db7bb49-b3e9-447f-ab7e-1f378580f7a9")
+	)
 	(no_connect
 		(at 213.36 99.06)
 		(uuid "27c12dcd-4bfc-47c7-b51c-6334ef400f6b")
@@ -2499,7 +2505,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 138.43) (xy 281.94 138.43)
+			(xy 284.48 138.43) (xy 271.78 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2629,7 +2635,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 138.43) (xy 307.34 138.43)
+			(xy 304.8 138.43) (xy 317.5 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2949,7 +2955,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 161.29) (xy 297.18 161.29)
+			(xy 294.64 161.29) (xy 304.8 161.29)
 		)
 		(stroke
 			(width 0)
@@ -3986,7 +3992,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:GND")
-		(at 307.34 138.43 90)
+		(at 317.5 138.43 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3996,7 +4002,7 @@
 		(dnp no)
 		(uuid "37fc0d93-0928-4b10-892c-a6ed40d451eb")
 		(property "Reference" "#PWR013"
-			(at 307.34 143.43 0)
+			(at 317.5 143.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4007,7 +4013,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 311.15 138.43 90)
+			(at 321.31 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4018,7 +4024,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 307.34 138.43 0)
+			(at 317.5 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4029,7 +4035,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 307.34 138.43 0)
+			(at 317.5 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4040,7 +4046,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 307.34 138.43 0)
+			(at 317.5 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4475,8 +4481,8 @@
 		)
 	)
 	(symbol
-		(lib_id "FRANK:GND")
-		(at 297.18 161.29 90)
+		(lib_id "FRANK:+3V3")
+		(at 248.92 171.45 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4484,9 +4490,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "764d943f-c9b2-430a-b95b-fd601146e4f4")
-		(property "Reference" "#PWR016"
-			(at 297.18 166.29 0)
+		(uuid "6c5d44b8-9916-4dd0-8699-987fbbe0966b")
+		(property "Reference" "#PWR0901"
+			(at 248.92 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4496,19 +4502,19 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 300.99 161.29 90)
+		(property "Value" "+3V3"
+			(at 252.73 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 297.18 161.29 0)
+			(at 248.92 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4519,7 +4525,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 161.29 0)
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fcd107b-40ae-493d-b1a1-a8cc2ed6a156")
+		)
+		(instances
+			(project "frank_pga"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/65fb73b9-6257-4af3-8b2f-444e72e73276"
+					(reference "#PWR0901")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:GND")
+		(at 304.8 161.29 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "764d943f-c9b2-430a-b95b-fd601146e4f4")
+		(property "Reference" "#PWR016"
+			(at 304.8 166.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 308.61 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 304.8 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4530,7 +4614,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 297.18 161.29 0)
+			(at 304.8 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4738,29 +4822,7 @@
 				(justify left)
 			)
 		)
-		(property "Capacitance" "10 µF"
-			(at 130.81 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
-			(at 128.27 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1713"
 			(at 128.27 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4784,6 +4846,28 @@
 		)
 		(property "Description" ""
 			(at 128.27 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "10 µF"
+			(at 130.81 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C1713"
+			(at 128.27 138.43 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4841,29 +4925,7 @@
 				(justify left)
 			)
 		)
-		(property "Capacitance" "100 nF"
-			(at 143.51 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
-			(at 140.97 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
 			(at 140.97 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4887,6 +4949,28 @@
 		)
 		(property "Description" ""
 			(at 140.97 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100 nF"
+			(at 143.51 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 140.97 138.43 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5064,7 +5148,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:GND")
-		(at 281.94 138.43 270)
+		(at 271.78 138.43 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5074,7 +5158,7 @@
 		(dnp no)
 		(uuid "adfcac3a-9af0-445f-9a00-d68fa4f09ed5")
 		(property "Reference" "#PWR012"
-			(at 281.94 143.43 0)
+			(at 271.78 143.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5085,7 +5169,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 278.13 138.43 90)
+			(at 267.97 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5096,7 +5180,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 281.94 138.43 0)
+			(at 271.78 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5107,7 +5191,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 281.94 138.43 0)
+			(at 271.78 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5118,7 +5202,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 281.94 138.43 0)
+			(at 271.78 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5336,17 +5420,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C17414"
-			(at 154.94 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 154.94 138.43 0)
 			(hide yes)
@@ -5360,6 +5433,17 @@
 		)
 		(property "Description" ""
 			(at 154.94 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 154.94 138.43 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5643,100 +5727,6 @@
 		)
 	)
 	(symbol
-		(lib_id "FRANK:Conn_01x03_Pin")
-		(at 289.56 161.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f26e12ad-4a3d-4081-8bcb-7671b7eb905f")
-		(property "Reference" "J13"
-			(at 281.94 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DEBUG"
-			(at 281.94 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "FRANK:JST_SH_1x03_P1.00mm_Vertical"
-			(at 289.56 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C160389"
-			(at 289.56 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 289.56 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 289.56 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87fa66ce-18e5-4c16-94e3-c9c0662397d7")
-		)
-		(pin "2"
-			(uuid "2740bbf8-475b-45e2-bcc6-52ad4bf10c15")
-		)
-		(pin "3"
-			(uuid "2f513293-df2a-41e2-afef-699b46cb2295")
-		)
-		(instances
-			(project "frank_pga"
-				(path "/31e29fe6-edab-47a0-8248-0000ea205779/65fb73b9-6257-4af3-8b2f-444e72e73276"
-					(reference "J13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "FRANK:R")
 		(at 248.92 167.64 0)
 		(unit 1)
@@ -5748,7 +5738,7 @@
 		(dnp yes)
 		(uuid "f041624f-af16-40fc-973a-ecf7f31a128d")
 		(property "Reference" "R89"
-			(at 251.45999999999998 166.37 0)
+			(at 251.46 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5759,7 +5749,7 @@
 			)
 		)
 		(property "Value" "10 kΩ"
-			(at 251.45999999999998 168.91 0)
+			(at 251.46 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5829,8 +5819,8 @@
 		)
 	)
 	(symbol
-		(lib_id "FRANK:+3V3")
-		(at 248.92 171.45 270)
+		(lib_id "FRANK:Conn_01x03_Pin")
+		(at 289.56 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5838,20 +5828,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6c5d44b8-9916-4dd0-8699-987fbbe0966b")
-		(property "Reference" "#PWR0901"
-			(at 248.92 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 252.73 171.45 90)
+		(uuid "f26e12ad-4a3d-4081-8bcb-7671b7eb905f")
+		(property "Reference" "J13"
+			(at 281.94 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5861,8 +5840,19 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 248.92 171.45 0)
+		(property "Value" "DEBUG"
+			(at 281.94 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FRANK:JST_SH_1x03_P1.00mm_Vertical"
+			(at 289.56 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5873,7 +5863,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 171.45 0)
+			(at 289.56 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5883,8 +5873,18 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 248.92 171.45 0)
+		(property "Description" ""
+			(at 289.56 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C160389"
+			(at 289.56 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5895,22 +5895,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "6fcd107b-40ae-493d-b1a1-a8cc2ed6a156")
+			(uuid "87fa66ce-18e5-4c16-94e3-c9c0662397d7")
+		)
+		(pin "2"
+			(uuid "2740bbf8-475b-45e2-bcc6-52ad4bf10c15")
+		)
+		(pin "3"
+			(uuid "2f513293-df2a-41e2-afef-699b46cb2295")
 		)
 		(instances
 			(project "frank_pga"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/65fb73b9-6257-4af3-8b2f-444e72e73276"
-					(reference "#PWR0901")
+					(reference "J13")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(junction
-		(at 248.92 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4db7bb49-b3e9-447f-ab7e-1f378580f7a9")
-	)
-
 )
