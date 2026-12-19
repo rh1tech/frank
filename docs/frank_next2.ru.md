@@ -8,8 +8,6 @@ FRANK Next — флагман: два кристалла RP2350 на одной 
 
 Это ревизия B (2.00). Ревизия A (1.xx) с ESP8266 и консолью CH343P лежит в [frank-archive](https://github.com/rh1tech/frank-archive/tree/main/frank_next).
 
-> **Состояние:** плата 2.00 собрана и проверена.
-
 - **Размер платы:** 99,0 × 54,0 мм, 4 слоя
 - **Проект KiCad:** [`hardware/frank_next2/`](../hardware/frank_next2)
 - **Гербер-файлы:** [`hardware/frank_next2/gerbers/`](../hardware/frank_next2/gerbers/) (`frank_next2_2_00.zip`)
