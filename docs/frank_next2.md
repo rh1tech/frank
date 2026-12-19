@@ -8,7 +8,7 @@ FRANK Next is the flagship: two RP2350 dies on one board. An RP2350B master runs
 
 This is revision B (2.00). Revision A (1.xx), with an ESP8266 and a CH343P console, is in [frank-archive](https://github.com/rh1tech/frank-archive/tree/main/frank_next).
 
-> **Status:** the 2.00 PCB is in fabrication. No rev B board has been built and tested yet.
+> **Status:** the 2.00 board has been built and tested.
 
 - **PCB size:** 99.0 × 54.0 mm, 4 layers
 - **KiCad project:** [`hardware/frank_next2/`](../hardware/frank_next2)

@@ -1,6 +1,6 @@
 # FRANK
 
-Official page: **[frank.rh1.tech](https://frank.rh1.tech/)** — hub for all FRANK boards and firmware.
+Official page: **[frank2350.com](https://frank2350.com/)** — hub for all FRANK boards and firmware.
 
 FRANK is a hardware emulation platform built around the Raspberry Pi RP2350. It started as a fork of the [Murmulator](https://murmulator.tilda.ws/) project by [Alex Ekb](https://t.me/Alex_Eburg). Over time it picked up extra video outputs, audio paths, USB and WiFi support, and several form factors.
 
@@ -25,7 +25,7 @@ Experimental and work-in-progress designs live in [rh1tech/frank-lab](https://gi
 
 FRANK PGA, FRANK Oldskool and FRANK Mini use the M2 GPIO layout, so firmware built for M2 runs on them (subject to the outputs each board has). FRANK Next carries two RP2350 dies: firmware must be built for that split, or the second die simply sits idle. FRANK Nano and FRANK Z0 have their own pinouts (HDMI on the HSTX pins, USB host on PIO-USB; Z0 adds a Pi-style 40-pin header).
 
-**Status.** FRANK Oldskool 2.00 has been built and tested. FRANK Next rev B 2.00 is in fabrication and has not been built yet. Check each board's release notes before ordering.
+**Status.** All six boards in this repository have been built and tested. Check each board's release notes before ordering.
 
 ## Supported software
 
@@ -120,7 +120,7 @@ scripts/       render-board-3d.sh, render-board-svgs.sh: the renders in docs/boa
 ## Links
 
 - [rh1.tech/projects/frank](https://rh1.tech/projects/frank) — project website
-- [frank.rh1.tech](https://frank.rh1.tech/) — boards, firmware and guides
+- [frank2350.com](https://frank2350.com/) — boards, firmware and guides
 - [rh1tech/frank-archive](https://github.com/rh1tech/frank-archive) — older boards, modules and accessories
 - [rh1tech/frank-lab](https://github.com/rh1tech/frank-lab) — experimental designs
 
