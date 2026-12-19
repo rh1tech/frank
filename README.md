@@ -8,7 +8,7 @@ The name comes from "Frankenstein". The board is stitched together from parts of
 
 ## Looking for an older board?
 
-This repository carries the four current boards only. FRANK, MegaFRANK, Old Skool FRANK, MiniFRANK, MicroFRANK, ZeroFRANK, FRANK Core 2U and Core 2 Proto, Nyx, the first FRANK PGA, FRANK Next rev A, XT8086 Alpha, the TurboSound and Hecate modules, older revisions and accessory adapters such as HDMI2VGA and USB2PS2 live in [rh1tech/frank-archive](https://github.com/rh1tech/frank-archive), each with its KiCad project, gerbers and guide.
+This repository carries the five current boards only. FRANK, MegaFRANK, the original Old Skool FRANK, MiniFRANK, MicroFRANK, ZeroFRANK, FRANK Core 2U and Core 2 Proto, Nyx, the first FRANK PGA, FRANK Next rev A, XT8086 Alpha, the TurboSound and Hecate modules, older revisions and accessory adapters such as HDMI2VGA and USB2PS2 live in [rh1tech/frank-archive](https://github.com/rh1tech/frank-archive), each with its KiCad project, gerbers and guide.
 
 Experimental and work-in-progress designs live in [rh1tech/frank-lab](https://github.com/rh1tech/frank-lab), FRANK PGA2 among them.
 
@@ -19,11 +19,12 @@ Experimental and work-in-progress designs live in [rh1tech/frank-lab](https://gi
 | [FRANK Next](./hardware/frank_next2) (rev B, 2.xx) | <img src="./docs/boards/3d/frank_next2-iso.png" alt="FRANK Next" width="220"> | 99.0 × 54.0 mm, 4 layers | RP2350B + RP2350A, both on-board | **Flagship.** Two RP2350 dies with 8 MB PSRAM each, TLV320DAC3100 codec (speaker and jack), RM2 WiFi/Bluetooth, RV-3032 RTC, three USB-A host ports behind a hub. |
 | [FRANK PGA](./hardware/frank_pga) | <img src="./docs/boards/3d/frank_pga-iso.png" alt="FRANK PGA" width="220"> | 100.0 × 95.0 mm, 2 layers | Pimoroni PGA2350 (RP2350B module) | Every output on one hand-solderable PCB: HDMI, VGA and composite, TDA1387 audio, PS/2, USB host, RM2 Wi-Fi and Bluetooth, RS232, DS3231 RTC, tape input, 4-bit microSD, expansion header. M2 GPIO layout. |
 | [FRANK Mini](./hardware/frank_mini) | <img src="./docs/boards/3d/frank_mini-iso.png" alt="FRANK Mini" width="220"> | 85.6 × 54.0 mm, 4 layers | RP2350A QFN, on-board | Credit-card size, full feature set: HDMI and VGA, TDA1387 audio, PS/2, gamepad, USB host, ESP-01S WiFi, RV-3032 RTC, 8 MB PSRAM. |
+| [FRANK Oldskool](./hardware/frank_oldskool) | <img src="./docs/boards/3d/frank_oldskool-iso.png" alt="FRANK Oldskool" width="220"> | 100.0 × 100.0 mm, 2 layers | Pimoroni PGA2350 (RP2350B module) | The through-hole friendly one: HDMI and VGA, PS/2, DB9 NES gamepad, TDA1545A or TDA1387T audio, tape input, ESP-01 WiFi, four USB-A ports behind a hub, microSD. Most passives take an 0805 or a through-hole part. M2 GPIO layout. |
 | [FRANK Nano](./hardware/frank_nano) | <img src="./docs/boards/3d/frank_nano-iso.png" alt="FRANK Nano" width="220"> | 42.0 × 35.0 mm, 4 layers | RP2350A QFN, on-board | The smallest: HDMI with HDMI audio, microSD, a USB-C host port (PIO-USB) for keyboard and gamepad, 16 MB flash, 8 MB PSRAM. |
 
-FRANK PGA and FRANK Mini use the M2 GPIO layout, so firmware built for M2 runs on them (subject to the outputs each board has). FRANK Next carries two RP2350 dies: firmware must be built for that split, or the second die simply sits idle. FRANK Nano has its own pinout (HDMI on the HSTX pins, USB host on PIO-USB).
+FRANK PGA, FRANK Oldskool and FRANK Mini use the M2 GPIO layout, so firmware built for M2 runs on them (subject to the outputs each board has). FRANK Next carries two RP2350 dies: firmware must be built for that split, or the second die simply sits idle. FRANK Nano has its own pinout (HDMI on the HSTX pins, USB host on PIO-USB).
 
-**Status.** FRANK Next rev B 2.00 is in fabrication and has not been built yet. Check each board's release notes before ordering.
+**Status.** FRANK Oldskool 2.00 has been built and tested. FRANK Next rev B 2.00 is in fabrication and has not been built yet. Check each board's release notes before ordering.
 
 ## Supported software
 
@@ -102,14 +103,14 @@ For quick switching between firmware, flash [frank-kickstart](https://github.com
 Most modern firmware (frank-os, frank-quest, frank-386, frank-genesis, frank-snes, frank-msx, frank-idtech1, frank-doom and so on) needs 8 MB of PSRAM. Every board here has it:
 
 - **FRANK Next**: 8 MB per die, both on-board.
-- **FRANK PGA**: the Pimoroni PGA2350 module carries 8 MB.
+- **FRANK PGA and FRANK Oldskool**: the Pimoroni PGA2350 module carries 8 MB.
 - **FRANK Mini and FRANK Nano**: 8 MB on-board.
 
 ## Repo layout
 
 ```
 hardware/      Board KiCad projects: frank_next2 (FRANK Next rev B), frank_pga,
-               frank_mini, frank_nano. Each has its gerbers/,
+               frank_oldskool, frank_mini, frank_nano. Each has its gerbers/,
                docs/<rev>/ (BOM, schematics, assembly drawing) and release.sh
 docs/          Board renders (docs/boards) and shared component datasheets
 scripts/       render-board-3d.sh, render-board-svgs.sh: the renders in docs/boards
