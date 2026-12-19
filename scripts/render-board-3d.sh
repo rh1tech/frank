@@ -158,7 +158,8 @@ iso_zoom() {
     frank_next)      echo "0.72" ;;
     frank_core2u)    echo "0.72" ;;
     frank_core2_proto) echo "0.70" ;;
-    oldskool|frank_oldskool) echo "0.68" ;;
+    oldskool)        echo "0.68" ;;
+    frank_oldskool)  echo "0.60" ;;  # 100 × 100 mm: at 0.68 the shadow leaves the canvas
     dino_z80)        echo "0.68" ;;
     xt8086_beta)     echo "0.68" ;;
     xt8086_alpha)    echo "0.68" ;;
