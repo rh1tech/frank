@@ -1,6 +1,8 @@
-# FRANK
+<a href="https://frank2350.com/"><img src="https://raw.githubusercontent.com/rh1tech/frank/master/.github/frank-banner.svg" alt="FRANK: small boards that run old computers and consoles. frank2350.com, rh1.tech, by Mikhail Matveev" width="100%"></a>
 
-Official page: **[frank2350.com](https://frank2350.com/)**, the site of all FRANK boards and firmware.
+<p align="center"><a href="https://frank2350.com/"><b>frank2350.com</b></a> · <a href="https://frank2350.com/firmware">All firmware</a> · <a href="https://rh1.tech/">rh1.tech</a></p>
+
+# FRANK
 
 FRANK is a hardware emulation platform built around the Raspberry Pi RP2350. It started as a fork of the [Murmulator](https://murmulator.tilda.ws/) project by [Alex Ekb](https://t.me/Alex_Eburg). Over time it gained more video outputs, better sound, USB, WiFi and boards of several sizes.
 
