@@ -62,23 +62,19 @@ The firmware is made for these boards by its own repositories. The up-to-date li
 |---|---|---|
 | Doom, Heretic, Hexen, Strife | [frank-idtech1](https://github.com/rh1tech/frank-idtech1) | needed |
 | Wolfenstein 3D | [frank-wolf3d](https://github.com/rh1tech/frank-wolf3d) | needed |
-| Duke Nukem 3D | [frank-duke3d](https://github.com/rh1tech/frank-duke3d) | needed |
+| Duke Nukem 3D, NAM, Blood, Shadow Warrior, Redneck Rampage | [frank-build](https://github.com/rh1tech/frank-build) | needed |
 | Prince of Persia | [frank-prince](https://github.com/rh1tech/frank-prince) | needed |
 | Digger | [frank-digger](https://github.com/rh1tech/frank-digger) | no |
 | ScummVM | [frank-quest](https://github.com/rh1tech/frank-quest) | needed |
 | Cannon Fodder | [frank-fodder](https://github.com/rh1tech/frank-fodder) | needed |
-| Blood | [frank-blood](https://github.com/rh1tech/frank-blood) | needed |
 | Carmageddon | [frank-carma](https://github.com/rh1tech/frank-carma) | needed |
 | Castlevania: Symphony of the Night | [frank-castle](https://github.com/rh1tech/frank-castle) | needed |
 | Diablo | [frank-diablo](https://github.com/rh1tech/frank-diablo) | needed |
 | Dungeon Keeper | [frank-dk1](https://github.com/rh1tech/frank-dk1) | needed |
 | Quake II | [frank-quake2](https://github.com/rh1tech/frank-quake2) | needed |
 | Red Alert | [frank-redalert](https://github.com/rh1tech/frank-redalert) | needed |
-| Redneck Rampage | [frank-redneck](https://github.com/rh1tech/frank-redneck) | needed |
-| Shadow Warrior | [frank-shadowwarrior](https://github.com/rh1tech/frank-shadowwarrior) | needed |
 | Warcraft | [frank-war1](https://github.com/rh1tech/frank-war1) | needed |
 | Warcraft II | [frank-war2](https://github.com/rh1tech/frank-war2) | needed |
-| Duke 3D, Blood and other Build games | [frank-build](https://github.com/rh1tech/frank-build) | helps |
 
 ### Systems and tools
 
