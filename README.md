@@ -1,10 +1,10 @@
 # FRANK
 
-Official page: **[frank2350.com](https://frank2350.com/)** — hub for all FRANK boards and firmware.
+Official page: **[frank2350.com](https://frank2350.com/)**, the site of all FRANK boards and firmware.
 
-FRANK is a hardware emulation platform built around the Raspberry Pi RP2350. It started as a fork of the [Murmulator](https://murmulator.tilda.ws/) project by [Alex Ekb](https://t.me/Alex_Eburg). Over time it picked up extra video outputs, audio paths, USB and WiFi support, and several form factors.
+FRANK is a hardware emulation platform built around the Raspberry Pi RP2350. It started as a fork of the [Murmulator](https://murmulator.tilda.ws/) project by [Alex Ekb](https://t.me/Alex_Eburg). Over time it gained more video outputs, better sound, USB, WiFi and boards of several sizes.
 
-The name comes from "Frankenstein". The board is stitched together from parts of different projects, so the name stuck.
+The name is short for Frankenstein: the first board was put together from parts of different projects.
 
 ## Looking for an older board?
 
@@ -27,85 +27,94 @@ FRANK PGA, FRANK Oldskool and FRANK Mini use the M2 GPIO layout, so firmware bui
 
 **Status.** All six boards in this repository have been built and tested. Check each board's release notes before ordering.
 
-## Supported software
+## Firmware
 
-Over thirty emulators and native ports run on FRANK boards.
+The firmware is made for these boards by its own repositories. The up-to-date list, with screenshots, boards and downloads, is on [frank2350.com](https://frank2350.com/content/platforms).
 
-### Console emulators
+### Consoles and home computers
 
-| Firmware | Platform | Repository | PSRAM required |
-|----------|----------|------------|----------------|
-| frank-nes | NES / Famicom (Dendy) | [frank-nes](https://github.com/rh1tech/frank-nes) | Yes (8 MB) |
-| frank-snes | SNES / Super Famicom | [frank-snes](https://github.com/rh1tech/frank-snes) | Yes (8 MB) |
-| frank-genesis | Sega Genesis / Mega Drive | [frank-genesis](https://github.com/rh1tech/frank-genesis) | Yes (8 MB) |
-| frank-c64 | Commodore 64 | [frank-c64](https://github.com/rh1tech/frank-c64) | Yes (8 MB) |
-| frank-apple | Apple IIe | [frank-apple](https://github.com/rh1tech/frank-apple) | Optional |
-| frank-msx | MSX / MSX2 / MSX2+ (fMSX core) | [frank-msx](https://github.com/rh1tech/frank-msx) | Yes (8 MB) |
+| Firmware | Repository | PSRAM |
+|---|---|---|
+| NES / Famicom / Dendy | [frank-nes](https://github.com/rh1tech/frank-nes) | needed |
+| Super Nintendo | [frank-snes](https://github.com/rh1tech/frank-snes) | needed |
+| Sega Mega Drive / Genesis | [frank-genesis](https://github.com/rh1tech/frank-genesis) | needed |
+| MSX, MSX2, MSX2+ | [frank-msx](https://github.com/rh1tech/frank-msx) | needed |
+| Amstrad CPC | [frank-cpc](https://github.com/rh1tech/frank-cpc) | needed |
+| BBC Micro | [frank-micro](https://github.com/rh1tech/frank-micro) | no |
+| Commodore 64 | [frank-c64](https://github.com/rh1tech/frank-c64) | helps |
+| Apple IIe | [frank-apple](https://github.com/rh1tech/frank-apple) | helps |
+| Neo Geo | [frank-neogeo](https://github.com/rh1tech/frank-neogeo) | helps |
 
-### PC emulation
+### Computers
 
-| Firmware | Platform | Repository | PSRAM required |
-|----------|----------|------------|----------------|
-| frank-386 | IBM PC i386 (DOS, Windows 3.x/95, Linux) | [frank-386](https://github.com/rh1tech/frank-386) | Yes (8 MB) |
+| Firmware | Repository | PSRAM |
+|---|---|---|
+| Amiga | [frank-amiga](https://github.com/rh1tech/frank-amiga) | needed |
+| eCat3 | [frank-ecat](https://github.com/rh1tech/frank-ecat) | needed |
+| PC 386 | [frank-386](https://github.com/rh1tech/frank-386) | needed |
+| Macintosh | [frank-mac](https://github.com/rh1tech/frank-mac) | helps |
+| pico-speccy | [drewpo28/pico-speccy](https://github.com/drewpo28/pico-speccy) | helps |
+| SpeccyP | [billgilbert7000/SpeccyP](https://github.com/billgilbert7000/SpeccyP) | helps |
 
-### Game engine ports
+### Games
 
-| Firmware | Game | Repository | PSRAM required |
-|----------|------|------------|----------------|
-| frank-idtech1 | DOOM, Heretic, Hexen, Strife (all-in-one) | [frank-idtech1](https://github.com/rh1tech/frank-idtech1) | Yes (8 MB) |
-| frank-doom | DOOM (standalone) | [frank-doom](https://github.com/rh1tech/frank-doom) | Yes (8 MB) |
-| frank-heretic | Heretic | [frank-heretic](https://github.com/rh1tech/frank-heretic) | Yes (8 MB) |
-| frank-wolf3d | Wolfenstein 3D | [frank-wolf3d](https://github.com/rh1tech/frank-wolf3d) | Yes (8 MB) |
-| frank-duke3d | Duke Nukem 3D | [frank-duke3d](https://github.com/rh1tech/frank-duke3d) | Yes (8 MB) |
-| frank-prince | Prince of Persia | [frank-prince](https://github.com/rh1tech/frank-prince) | Yes (8 MB) |
-| frank-digger | Digger Remastered | [frank-digger](https://github.com/rh1tech/frank-digger) | No |
-| frank-quest | ScummVM (AGI, SCI, SCUMM v1–v7, GOB, KYRA — King's Quest, Monkey Island, Day of the Tentacle, Full Throttle, Gobliiins, Kyrandia and more) | [frank-quest](https://github.com/rh1tech/frank-quest) | Yes (8 MB) |
+| Firmware | Repository | PSRAM |
+|---|---|---|
+| Doom, Heretic, Hexen, Strife | [frank-idtech1](https://github.com/rh1tech/frank-idtech1) | needed |
+| Wolfenstein 3D | [frank-wolf3d](https://github.com/rh1tech/frank-wolf3d) | needed |
+| Duke Nukem 3D | [frank-duke3d](https://github.com/rh1tech/frank-duke3d) | needed |
+| Prince of Persia | [frank-prince](https://github.com/rh1tech/frank-prince) | needed |
+| Digger | [frank-digger](https://github.com/rh1tech/frank-digger) | no |
+| ScummVM | [frank-quest](https://github.com/rh1tech/frank-quest) | needed |
+| Cannon Fodder | [frank-fodder](https://github.com/rh1tech/frank-fodder) | needed |
+| Blood | [frank-blood](https://github.com/rh1tech/frank-blood) | needed |
+| Carmageddon | [frank-carma](https://github.com/rh1tech/frank-carma) | needed |
+| Castlevania: Symphony of the Night | [frank-castle](https://github.com/rh1tech/frank-castle) | needed |
+| Diablo | [frank-diablo](https://github.com/rh1tech/frank-diablo) | needed |
+| Dungeon Keeper | [frank-dk1](https://github.com/rh1tech/frank-dk1) | needed |
+| Quake II | [frank-quake2](https://github.com/rh1tech/frank-quake2) | needed |
+| Red Alert | [frank-redalert](https://github.com/rh1tech/frank-redalert) | needed |
+| Redneck Rampage | [frank-redneck](https://github.com/rh1tech/frank-redneck) | needed |
+| Shadow Warrior | [frank-shadowwarrior](https://github.com/rh1tech/frank-shadowwarrior) | needed |
+| Warcraft | [frank-war1](https://github.com/rh1tech/frank-war1) | needed |
+| Warcraft II | [frank-war2](https://github.com/rh1tech/frank-war2) | needed |
+| Duke 3D, Blood and other Build games | [frank-build](https://github.com/rh1tech/frank-build) | helps |
 
-### OS and utilities
+### Systems and tools
 
-| Firmware | Description | Repository | PSRAM required |
-|----------|-------------|------------|----------------|
-| frank-os | Full desktop OS (Windows 95-style GUI, apps, built-in emulators) | [frank-os](https://github.com/rh1tech/frank-os) | Yes (8 MB) |
-| frank-kickstart | UF2 firmware launcher with SD card browser | [frank-kickstart](https://github.com/rh1tech/frank-kickstart) | Optional |
-| frank-manul | Text-mode web browser (HTTP/HTTPS via ESP-01 WiFi) | [frank-manul](https://github.com/rh1tech/frank-manul) | Yes (8 MB) |
-| frank-netcard | AT modem firmware for the ESP-01 WiFi module | [frank-netcard](https://github.com/rh1tech/frank-netcard) | No |
+| Firmware | Repository | PSRAM |
+|---|---|---|
+| FRANK OS | [frank-os](https://github.com/rh1tech/frank-os) | helps |
+| Video player | [frank-video](https://github.com/rh1tech/frank-video) | needed |
+| Kickstart | [frank-kickstart](https://github.com/rh1tech/frank-kickstart) | needed |
+| FRANK Dev | [frank-dev](https://github.com/rh1tech/frank-dev) | needed |
+| Hardware test | [frank-test](https://github.com/rh1tech/frank-test) | helps |
+| Gamepad setup | [frank-gamepad](https://github.com/rh1tech/frank-gamepad) | no |
+| Manul web browser | [frank-manul](https://github.com/rh1tech/frank-manul) | needed |
+| Netcard for the ESP-01 | [frank-netcard](https://github.com/rh1tech/frank-netcard) | no |
+| Athena | [athena](https://github.com/rh1tech/athena) | needed |
+| Hecate | [hecate](https://github.com/rh1tech/hecate) | no |
+| Murmulator OS 2 | [DnCraptor/murmulator-os2](https://github.com/DnCraptor/murmulator-os2) | helps |
 
-### Murmulator firmware
+Hecate and Netcard do not run on the RP2350: Hecate is for an RP2040 board of its own, Netcard goes into the ESP-01 WiFi module.
 
-The original [Murmulator](https://murmulator.ru/) project provides additional firmware that runs on FRANK boards as well:
-
-**ZX Spectrum cores:** ZX Spectrum 48K / 128K / +3e (tecnocat, pico-spec, frut-bat, ZX Speccy P, murmulator), ZX Elf (pico-alf).
-
-**Other cross-platform emulators:** MS-DOS IBM PC XT 8088, BK-0010 / BK-0011M, Radio 86RK, Macintosh, Atari 800, NES / Famicom / Dendy, Sega Master System / Game Gear, NEC PC Engine / TurboGrafx-16, Nintendo GameBoy / GameBoy Color, Watara Supervision, Atari Lynx, Bandai Wonderswan / Wonderswan Color, NeoGeo Pocket Color, Gamate, Game & Watch / Elektronika.
-
-**Tools and applications:** MurmulatorOS, Picomite MMBasic, VersaTerm, the original Murmulator bootloader.
-
-### Other compatible boards
-
-Most firmware also runs on the archived FRANK boards ([frank-archive](https://github.com/rh1tech/frank-archive)) and on:
-
-- Murmulator (M1 and M2)
-- Olimex PICO-PC (some firmware)
-- Waveshare RP2350-PiZero (some firmware)
+Much of it also runs on the older boards in [frank-archive](https://github.com/rh1tech/frank-archive), on Murmulator 1.x and 2.0 and on some boards of Olimex, Waveshare, Pimoroni and Adafruit. The release page of each firmware lists its boards.
 
 ## Getting started
 
-1. Order or fab the PCB (gerbers are in each board's `gerbers/` directory).
-2. Source the components using the BOM (`hardware/<board>/docs/<rev>/bom.html`).
-3. Solder following the assembly drawing (`hardware/<board>/docs/<rev>/assembly.pdf`), starting with the smallest passives and working outwards.
-4. Flash firmware: hold BOOTSEL on the RP chip, plug USB, release, copy a `.uf2` file to the drive that appears (or use `picotool load`).
-5. Insert an SD card with ROMs, WADs or disk images.
-6. Plug in a display, keyboard and gamepad.
+[frank2350.com](https://frank2350.com/hardware) has a build guide for every board: what to order, what to solder in which order, and the first start, with pictures. In short:
 
-For quick switching between firmware, flash [frank-kickstart](https://github.com/rh1tech/frank-kickstart) first. It gives you a graphical launcher that re-flashes from SD without touching BOOTSEL again.
+1. Order the PCB. The gerbers are in each board's `gerbers/` directory.
+2. Order the parts from the list in `hardware/<board>/docs/<rev>/bom.html`.
+3. Solder them with the assembly drawing, `assembly.pdf`, beside it: the small parts first, the tall ones last.
+4. Hold the board's BOOT button, connect USB to a computer and let go. Copy a `.uf2` file to the drive that appears.
+5. Put the games or disk images on a microSD card, connect a screen, a keyboard and a gamepad, and switch the board on.
+
+To change firmware without a computer, install [frank-kickstart](https://github.com/rh1tech/frank-kickstart): it starts other firmware from the SD card.
 
 ## PSRAM
 
-Most modern firmware (frank-os, frank-quest, frank-386, frank-genesis, frank-snes, frank-msx, frank-idtech1, frank-doom and so on) needs 8 MB of PSRAM. Every board here has it:
-
-- **FRANK Next**: 8 MB per die, both on-board.
-- **FRANK PGA and FRANK Oldskool**: the Pimoroni PGA2350 module carries 8 MB.
-- **FRANK Mini, FRANK Nano and FRANK Z0**: 8 MB on-board.
+Most firmware needs 8 MB of PSRAM, and every board here has it: on the board itself (FRANK Next has 8 MB for each processor), or on the PGA2350 module of FRANK PGA and FRANK Oldskool.
 
 ## Repo layout
 
@@ -123,40 +132,6 @@ scripts/       render-board-3d.sh, render-board-svgs.sh: the renders in docs/boa
 - [frank2350.com](https://frank2350.com/) — boards, firmware and guides
 - [rh1tech/frank-archive](https://github.com/rh1tech/frank-archive) — older boards, modules and accessories
 - [rh1tech/frank-lab](https://github.com/rh1tech/frank-lab) — experimental designs
-
-### Firmware repositories
-
-Console emulators:
-
-- [frank-nes](https://github.com/rh1tech/frank-nes) — NES / Famicom (Dendy)
-- [frank-snes](https://github.com/rh1tech/frank-snes) — SNES / Super Famicom
-- [frank-genesis](https://github.com/rh1tech/frank-genesis) — Sega Genesis / Mega Drive
-- [frank-c64](https://github.com/rh1tech/frank-c64) — Commodore 64
-- [frank-apple](https://github.com/rh1tech/frank-apple) — Apple IIe
-- [frank-msx](https://github.com/rh1tech/frank-msx) — MSX / MSX2 / MSX2+
-
-PC emulation:
-
-- [frank-386](https://github.com/rh1tech/frank-386) — IBM PC i386 (DOS, Windows 3.x/95, Linux)
-
-Game engine ports:
-
-- [frank-idtech1](https://github.com/rh1tech/frank-idtech1) — DOOM, Heretic, Hexen, Strife (all-in-one)
-- [frank-doom](https://github.com/rh1tech/frank-doom) — DOOM (standalone)
-- [frank-heretic](https://github.com/rh1tech/frank-heretic) — Heretic
-- [frank-wolf3d](https://github.com/rh1tech/frank-wolf3d) — Wolfenstein 3D
-- [frank-duke3d](https://github.com/rh1tech/frank-duke3d) — Duke Nukem 3D
-- [frank-prince](https://github.com/rh1tech/frank-prince) — Prince of Persia
-- [frank-digger](https://github.com/rh1tech/frank-digger) — Digger Remastered
-- [frank-quest](https://github.com/rh1tech/frank-quest) — ScummVM (AGI, SCI, SCUMM, GOB, KYRA)
-
-OS and utilities:
-
-- [frank-os](https://github.com/rh1tech/frank-os) — Full desktop OS with built-in emulators
-- [frank-kickstart](https://github.com/rh1tech/frank-kickstart) — UF2 firmware launcher
-- [frank-manul](https://github.com/rh1tech/frank-manul) — Text-mode web browser
-- [frank-netcard](https://github.com/rh1tech/frank-netcard) — AT modem firmware for ESP-01
-- [hecate](https://github.com/rh1tech/hecate) — USB-to-PS/2 bridge for the RP2040-Zero
 
 ## Author
 

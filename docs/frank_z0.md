@@ -4,12 +4,14 @@
   <img src="./boards/3d/frank_z0-iso.png" alt="FRANK Z0 3D render" width="640">
 </p>
 
-FRANK Z0 is a FRANK on a Raspberry Pi Zero-sized board: an RP2350B with 16 MB flash and 8 MB PSRAM, mini HDMI, a TLV320DAC3100 audio codec with a speaker amplifier and a headphone output, microSD, two USB-C ports and a 40-pin Pi-style header. One USB-C port powers and flashes the board; the other is a USB host for a keyboard or gamepad, driven by the RP2350's PIO.
-
 - **PCB size:** 65.0 × 30.0 mm, 4 layers, Pi Zero mounting holes
 - **KiCad project:** [`hardware/frank_z0/`](../hardware/frank_z0)
 - **Gerbers:** [`hardware/frank_z0/gerbers/`](../hardware/frank_z0/gerbers/) (`frank_z0_1_01.zip`)
 - **BOM, schematics PDF, assembly drawing:** [`hardware/frank_z0/docs/1/01/`](../hardware/frank_z0/docs/)
+
+## Build it
+
+The [build guide](https://frank2350.com/hardware/frank-z0/build) goes through it step by step, from the parts to the first start.
 
 ## What's on the board
 
@@ -76,15 +78,6 @@ FRANK Z0 is a FRANK on a Raspberry Pi Zero-sized board: an RP2350B with 16 MB fl
 | 35 | GPIO31 | 36 | GPIO1 |
 | 37 | GPIO29 | 38 | GPIO28 |
 | 39 | GND | 40 | GPIO27 |
-
-## Building it
-
-The board uses 0402 parts and QFN packages: order it assembled from a PCB house. It is a 4-layer board on the JLC04161H-2116 stackup (select it when ordering).
-
-## First boot
-
-1. Hold BOOT and connect the "USB" port to a computer: the board appears as an `RP2350` drive. Copy a `.uf2` file to it, or use `picotool load`.
-2. Connect HDMI, a keyboard or gamepad to the "PIO" port, and power from the "USB" port.
 
 ## Firmware
 

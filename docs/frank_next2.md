@@ -4,14 +4,14 @@
   <img src="./boards/3d/frank_next2-iso.png" alt="FRANK Next 3D render" width="640">
 </p>
 
-FRANK Next is the flagship: two RP2350 dies on one board. An RP2350B master runs the emulator, video, sound and storage; an RP2350A slave carries the WiFi and Bluetooth radio and is free for whatever a firmware gives it. Each die has its own 16 MB flash and 8 MB PSRAM, and they talk over two 8-bit parallel buses.
-
-This is revision B (2.00). Revision A (1.xx), with an ESP8266 and a CH343P console, is in [frank-archive](https://github.com/rh1tech/frank-archive/tree/main/frank_next).
-
 - **PCB size:** 99.0 × 54.0 mm, 4 layers
 - **KiCad project:** [`hardware/frank_next2/`](../hardware/frank_next2)
 - **Gerbers:** [`hardware/frank_next2/gerbers/`](../hardware/frank_next2/gerbers/) (`frank_next2_2_00.zip`)
 - **BOM, schematics PDF, assembly drawing:** [`hardware/frank_next2/docs/2/00/`](../hardware/frank_next2/docs/)
+
+## Build it
+
+The [build guide](https://frank2350.com/hardware/frank-next/build) goes through it step by step, from the parts to the first start.
 
 ## What's on the board
 
@@ -66,17 +66,6 @@ This is revision B (2.00). Revision A (1.xx), with an ESP8266 and a CH343P conso
 | 47 | PSRAM chip select |
 
 The slave's link pins are wired mirrored (bus A in on GPIO16–23 as D7..D0 with CLK 15 and VALID 14, bus B out on GPIO6–13 as D7..D0 with CLK 4 and VALID 5). Both ends still send at the full rate: [frank-sdk](https://github.com/rh1tech/frank-sdk) turns the words around on receipt. Its PSRAM is on GPIO0, its UART on GPIO24/25 (J6), the RM2 on GPIO26–29.
-
-## Building it
-
-The board uses fine-pitch QFN parts and is meant for assembly by a PCB house: the gerbers and the BOM in `docs/2/00/` are ready for that. Through-hole and large parts (USB-A, jacks, the speaker connector, the battery holder) can be added by hand.
-
-## First boot
-
-1. Insert a CR1220 cell if you want the clock to keep time.
-2. Hold MBOOT and connect the "RP2350B" USB-C to a computer: the master appears as an `RP2350` drive. Copy a `.uf2` file to it, or use `picotool load`.
-3. Do the same for the slave with SBOOT and the "RP2350A" port, when a firmware has a slave image.
-4. Connect HDMI, a USB keyboard to one of the USB-A ports, and power up.
 
 ## Firmware
 

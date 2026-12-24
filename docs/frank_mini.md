@@ -4,14 +4,14 @@
   <img src="./boards/3d/frank_mini-iso.png" alt="FRANK Mini 3D render" width="640">
 </p>
 
-FRANK Mini is a full-featured FRANK the size of a credit card. An RP2350A sits on the board with 16 MB flash and 8 MB PSRAM, and around it are HDMI and VGA, the TDA1387 audio path, PS/2, a gamepad port, two USB-A host ports, an ESP-01S WiFi socket, a real-time clock and a tape input. The pinout is M2, so firmware built for M2 runs on it.
-
-It succeeds MiniFRANK, which is in [frank-archive](https://github.com/rh1tech/frank-archive/tree/main/minifrank).
-
 - **PCB size:** 85.6 × 54.0 mm, 4 layers
 - **KiCad project:** [`hardware/frank_mini/`](../hardware/frank_mini)
 - **Gerbers:** [`hardware/frank_mini/gerbers/`](../hardware/frank_mini/gerbers/) (`frank_mini_1_00.zip`)
 - **BOM, schematics PDF, assembly drawing:** [`hardware/frank_mini/docs/1/00/`](../hardware/frank_mini/docs/)
+
+## Build it
+
+The [build guide](https://frank2350.com/hardware/frank-mini/build) goes through it step by step, from the parts to the first start.
 
 ## What's on the board
 
@@ -42,6 +42,7 @@ It succeeds MiniFRANK, which is in [frank-archive](https://github.com/rh1tech/fr
 | DE-9 | NES/SNES gamepads |
 | 3.5 mm × 2 | Line out; tape input |
 | Ext_Sound | TurboSound module header |
+| PWR (J1) | Power header: 5 V, 3.3 V and GND |
 | UART, DEBUG | JST-SH: the RP2350's UART and SWD |
 | DIP switch (3) | Audio source (TDA1387 or TurboSound), tape input, USB to the USB-C socket |
 | Power switch | On/off; the Force On jumper bridges it |
@@ -66,16 +67,6 @@ It succeeds MiniFRANK, which is in [frank-archive](https://github.com/rh1tech/fr
 | 25 | Blue LED |
 | 26, 27 | Gamepad data 1, data 2 |
 | 28, 29 | I²C SDA, SCL (RV-3032) |
-
-## Building it
-
-The RP2350A, its flash and the USB parts are fine-pitch: a PCB house can assemble the board from the gerbers and the BOM in `docs/1/00/`, or you can solder it with hot air and a fine iron. Fit the connectors, the battery holder and the switches last.
-
-## First boot
-
-1. Hold RP Boot and connect the USB-C to a computer: the board appears as an `RP2350` drive. Copy a `.uf2` file to it, or use `picotool load`.
-2. Reset without holding RP Boot so the USB goes back to the hub.
-3. Connect a display, a keyboard and power.
 
 ## Firmware
 
