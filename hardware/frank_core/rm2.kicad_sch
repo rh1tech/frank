@@ -12,7 +12,7 @@
 		(comment 2 "Block code: RF")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x05"
+		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -32,8 +32,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x05"
-				(at 0 -7.62 0)
+			(property "Value" "Conn_01x06"
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -64,7 +64,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -97,10 +97,10 @@
 					)
 				)
 			)
-			(symbol "Conn_01x05_1_1"
+			(symbol "Conn_01x06_1_1"
 				(rectangle
 					(start -1.27 6.35)
-					(end 1.27 -6.35)
+					(end 1.27 -8.89)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -156,6 +156,17 @@
 				(rectangle
 					(start -1.27 -4.953)
 					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -247,6 +258,24 @@
 						)
 					)
 					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2327,6 +2356,12 @@
 		(uuid "1fbd4501-574b-4dad-8e5f-5dd5ea43f26b")
 	)
 	(junction
+		(at 247.65 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22e04c77-6ee9-4112-9a34-b8dade5d80a8")
+	)
+	(junction
 		(at 194.31 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2339,6 +2374,12 @@
 		(uuid "40ef4445-2c5e-4215-83b0-a886cc771f00")
 	)
 	(junction
+		(at 247.65 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b2d0a08-604e-4450-a0ce-1cd8b11e8bda")
+	)
+	(junction
 		(at 212.09 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2349,6 +2390,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "627a1d53-79b7-4a78-817c-78e674f6695b")
+	)
+	(junction
+		(at 31.75 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79da3fe0-a9dd-40af-8f1d-2b68695d2ee2")
 	)
 	(junction
 		(at 69.85 58.42)
@@ -2373,12 +2420,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bc2db177-c3d1-4f44-add5-6f3c4c2438ee")
-	)
-	(junction
-		(at 69.85 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c3e831fc-3cef-40ea-a6b9-ab3a3cc03d02")
 	)
 	(junction
 		(at 194.31 101.6)
@@ -2435,14 +2476,6 @@
 		(uuid "3c5926be-4f36-4ecc-b2e9-a77746658b74")
 	)
 	(no_connect
-		(at 66.04 93.98)
-		(uuid "467e81fc-5ddc-4798-9444-6f51a9c81318")
-	)
-	(no_connect
-		(at 66.04 96.52)
-		(uuid "4fa28a76-f950-489c-bd97-d84c95cf5b43")
-	)
-	(no_connect
 		(at 66.04 73.66)
 		(uuid "53d34c69-75b9-4df7-8ffc-c4deb25e4a5d")
 	)
@@ -2487,20 +2520,8 @@
 		(uuid "dfda7c1f-73fe-42a1-afdc-a004eb9788a8")
 	)
 	(no_connect
-		(at 209.55 81.28)
-		(uuid "edd5dec4-3443-45e4-bd16-72eabe251ffd")
-	)
-	(no_connect
 		(at 66.04 83.82)
 		(uuid "efd4bbb7-99ce-44f7-a823-747eb74e2915")
-	)
-	(no_connect
-		(at 66.04 111.76)
-		(uuid "f698e625-d1b7-48f8-a4a9-3e9792034cd2")
-	)
-	(no_connect
-		(at 209.55 83.82)
-		(uuid "f6f79ff0-9820-4632-9a92-69e394510f39")
 	)
 	(wire
 		(pts
@@ -2514,6 +2535,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 44.45) (xy 78.74 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02c10908-1eb3-4f65-ae9c-85553d3d268f")
+	)
+	(wire
+		(pts
 			(xy 163.83 83.82) (xy 163.83 88.9)
 		)
 		(stroke
@@ -2521,6 +2552,16 @@
 			(type default)
 		)
 		(uuid "09735dce-ba7c-4856-a6c8-4bafbd4a2dd5")
+	)
+	(wire
+		(pts
+			(xy 92.71 46.99) (xy 85.09 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b10c3b8-3df8-43ed-93df-7704272caf0a")
 	)
 	(wire
 		(pts
@@ -2534,6 +2575,26 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 96.52) (xy 78.74 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f0b44a1-b852-40a8-9a51-ea2129dd546f")
+	)
+	(wire
+		(pts
+			(xy 66.04 93.98) (xy 78.74 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11c7fb67-18d9-466d-8a7c-412c9edea1e9")
+	)
+	(wire
+		(pts
 			(xy 66.04 88.9) (xy 78.74 88.9)
 		)
 		(stroke
@@ -2541,16 +2602,6 @@
 			(type default)
 		)
 		(uuid "14f88bc9-698b-4bf0-ac91-8165d77c5515")
-	)
-	(wire
-		(pts
-			(xy 69.85 44.45) (xy 92.71 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1adb3958-9448-4ae2-bbff-569c4b66fd6e")
 	)
 	(wire
 		(pts
@@ -2574,6 +2625,26 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 49.53) (xy 69.85 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "225d1530-8e65-4e0f-84db-30237e6e95b9")
+	)
+	(wire
+		(pts
+			(xy 209.55 81.28) (xy 215.9 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "283a0158-78ce-401f-833d-bbbfc4bbbe23")
+	)
+	(wire
+		(pts
 			(xy 66.04 66.04) (xy 85.09 66.04)
 		)
 		(stroke
@@ -2581,6 +2652,16 @@
 			(type default)
 		)
 		(uuid "2af82d60-fb86-45f1-b131-9a6411f8183e")
+	)
+	(wire
+		(pts
+			(xy 88.9 38.1) (xy 88.9 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b12ebf3-df0a-4547-b2ab-10ae84c2cc71")
 	)
 	(wire
 		(pts
@@ -2594,6 +2675,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 52.07) (xy 31.75 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "316a1914-261b-4fd7-a9ed-c6781a9ab530")
+	)
+	(wire
+		(pts
 			(xy 163.83 78.74) (xy 184.15 78.74)
 		)
 		(stroke
@@ -2604,13 +2695,23 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 78.74) (xy 213.36 78.74)
+			(xy 209.55 78.74) (xy 215.9 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3688349d-221d-48a1-b65c-38c08467bed0")
+	)
+	(wire
+		(pts
+			(xy 223.52 81.28) (xy 231.14 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "377c8b6b-8367-4fe5-9c12-a64179c039ba")
 	)
 	(wire
 		(pts
@@ -2624,23 +2725,23 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 78.74) (xy 234.95 81.28)
+			(xy 31.75 52.07) (xy 92.71 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39bbf874-c7f4-4c0e-a50b-56a87bc9f558")
+	)
+	(wire
+		(pts
+			(xy 247.65 78.74) (xy 247.65 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3b5d96fc-3172-45c6-a632-05bedd447b95")
-	)
-	(wire
-		(pts
-			(xy 50.8 53.34) (xy 50.8 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e2d9cca-a1fb-4a2f-96b9-6ccea7b75b60")
 	)
 	(wire
 		(pts
@@ -2674,7 +2775,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 54.61) (xy 21.59 57.15)
+			(xy 21.59 49.53) (xy 21.59 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2714,6 +2815,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 83.82) (xy 247.65 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dab386b-3e14-4449-9312-469ec65f9a95")
+	)
+	(wire
+		(pts
 			(xy 191.77 101.6) (xy 194.31 101.6)
 		)
 		(stroke
@@ -2724,7 +2835,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 63.5) (xy 78.74 63.5)
+			(xy 66.04 63.5) (xy 88.9 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2734,7 +2845,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 46.99) (xy 78.74 58.42)
+			(xy 78.74 44.45) (xy 78.74 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2784,6 +2895,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 83.82) (xy 247.65 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bd8dc36-70c8-4824-84d7-37719248be72")
+	)
+	(wire
+		(pts
 			(xy 163.83 78.74) (xy 163.83 83.82)
 		)
 		(stroke
@@ -2794,7 +2915,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 43.18) (xy 31.75 46.99)
+			(xy 31.75 38.1) (xy 31.75 41.91)
 		)
 		(stroke
 			(width 0)
@@ -2804,17 +2925,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 46.99) (xy 78.74 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "772dda89-0940-4b61-8e20-b3b08bd64617")
-	)
-	(wire
-		(pts
-			(xy 220.98 78.74) (xy 224.79 78.74)
+			(xy 223.52 78.74) (xy 231.14 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2854,26 +2965,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 54.61) (xy 31.75 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "809eb130-7117-4c0f-9cb4-51d0d2e84bd6")
-	)
-	(wire
-		(pts
-			(xy 92.71 52.07) (xy 88.9 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83770c6b-53a9-4f52-9917-dd19f029b344")
-	)
-	(wire
-		(pts
 			(xy 177.8 83.82) (xy 184.15 83.82)
 		)
 		(stroke
@@ -2881,6 +2972,16 @@
 			(type default)
 		)
 		(uuid "84845967-1a45-4644-94a1-a38cb9f02c82")
+	)
+	(wire
+		(pts
+			(xy 111.76 63.5) (xy 120.65 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89306ea0-1761-4a4e-a0cc-36fe2e22aeff")
 	)
 	(wire
 		(pts
@@ -2904,7 +3005,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 78.74) (xy 234.95 78.74)
+			(xy 238.76 78.74) (xy 247.65 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2924,13 +3025,33 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 58.42) (xy 69.85 54.61)
+			(xy 238.76 81.28) (xy 247.65 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a5bfb36e-1cac-4dfe-a192-db72d648b104")
+		(uuid "a780141c-b57e-4ac9-8ea2-a786fba281fa")
+	)
+	(wire
+		(pts
+			(xy 209.55 83.82) (xy 215.9 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7fd93e3-c395-4e3c-a3c2-3e12136dffd0")
+	)
+	(wire
+		(pts
+			(xy 223.52 83.82) (xy 231.14 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aae899c3-e25d-479d-8fa9-c14888f3b7ce")
 	)
 	(wire
 		(pts
@@ -2964,7 +3085,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 44.45) (xy 69.85 46.99)
+			(xy 69.85 38.1) (xy 69.85 41.91)
 		)
 		(stroke
 			(width 0)
@@ -2974,17 +3095,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 49.53) (xy 85.09 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7251fc5-5114-47af-bf7a-fdbefc079f43")
-	)
-	(wire
-		(pts
-			(xy 85.09 49.53) (xy 85.09 66.04)
+			(xy 85.09 46.99) (xy 85.09 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3014,6 +3125,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 49.53) (xy 88.9 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4858b19-6a11-42e7-8d98-000c579825c1")
+	)
+	(wire
+		(pts
 			(xy 163.83 83.82) (xy 170.18 83.82)
 		)
 		(stroke
@@ -3024,13 +3145,33 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 52.07) (xy 88.9 60.96)
+			(xy 88.9 49.53) (xy 88.9 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c64ee715-2176-47dd-8ae4-e06959310e98")
+	)
+	(wire
+		(pts
+			(xy 96.52 63.5) (xy 104.14 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd7de578-cba5-4371-8ecc-7e0208ad37a4")
+	)
+	(wire
+		(pts
+			(xy 31.75 49.53) (xy 31.75 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cff8af0f-8ccd-4aae-ba60-07aeadb108eb")
 	)
 	(wire
 		(pts
@@ -3044,16 +3185,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 43.18) (xy 69.85 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d367dd88-ddf3-4e6a-9291-5318d0b64f6f")
-	)
-	(wire
-		(pts
 			(xy 66.04 71.12) (xy 78.74 71.12)
 		)
 		(stroke
@@ -3064,13 +3195,63 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 43.18) (xy 21.59 46.99)
+			(xy 66.04 111.76) (xy 78.74 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8846ef9-9ceb-4fbb-bf4e-b41886f212de")
+	)
+	(wire
+		(pts
+			(xy 21.59 38.1) (xy 21.59 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "da49b402-9131-4b44-b067-b457ef735633")
+	)
+	(wire
+		(pts
+			(xy 50.8 38.1) (xy 50.8 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e786b9e2-6f56-49ec-ac17-0c83ba4c298e")
+	)
+	(wire
+		(pts
+			(xy 247.65 83.82) (xy 247.65 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb8a9af5-dd6b-4293-981e-446cf0e4417e")
+	)
+	(wire
+		(pts
+			(xy 120.65 63.5) (xy 120.65 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1a7cbe2-7692-4e95-b04b-4c75dcbd3384")
+	)
+	(wire
+		(pts
+			(xy 92.71 41.91) (xy 88.9 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f447cebc-52dd-400c-88ed-234790153be3")
 	)
 	(wire
 		(pts
@@ -3082,8 +3263,18 @@
 		)
 		(uuid "ff9cee28-c6cb-4962-95c9-08fa99ac777f")
 	)
-	(label "LED"
-		(at 213.36 78.74 180)
+	(label "LEDB"
+		(at 78.74 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "46bec7e2-ae0d-41f7-8aa2-5231e492fe3a")
+	)
+	(label "LEDG"
+		(at 215.9 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3091,6 +3282,56 @@
 			(justify right bottom)
 		)
 		(uuid "67aaa155-e25e-4bea-a57b-8e54e3c8338f")
+	)
+	(label "LEDB"
+		(at 215.9 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6bf79d14-e2da-41e9-bf32-ab867cac547d")
+	)
+	(label "LEDR"
+		(at 78.74 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "711e3cc0-6da0-435c-9c23-ae473e3a62f6")
+	)
+	(label "LEDR"
+		(at 215.9 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7f590385-6ee7-4c51-88c1-4bcca0e71820")
+	)
+	(label "EN"
+		(at 31.75 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9349059b-3d7a-465d-9d66-1c9fd0497156")
+	)
+	(label "IO0"
+		(at 69.85 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9fe3149-1cb6-44c3-9a33-2db5bdc1640e")
 	)
 	(label "TXD"
 		(at 78.74 60.96 180)
@@ -3102,15 +3343,15 @@
 		)
 		(uuid "b8a1f856-c1d8-4086-ad3d-c8c99ef1756c")
 	)
-	(label "LED"
-		(at 78.74 63.5 180)
+	(label "LEDG"
+		(at 78.74 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "eb02fde8-01af-4d70-abcd-51c16604d0ef")
+		(uuid "e505fcee-53a7-4b93-9c6a-6c60ca0d60dc")
 	)
 	(label "RXD"
 		(at 78.74 66.04 180)
@@ -3211,99 +3452,8 @@
 		(uuid "fbfff623-9efb-458b-9aea-2eb186c1e8cf")
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x05")
-		(at 97.79 49.53 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "17ae558c-ef28-41cb-8167-3d10a63ec4bc")
-		(property "Reference" "J16"
-			(at 100.33 50.8001 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ESP"
-			(at 100.33 48.2601 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-			(at 97.79 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 97.79 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "4630587d-d58b-4c75-a5fd-9948c0274c89")
-		)
-		(pin "2"
-			(uuid "fd8c3b90-e21e-4feb-b90a-22e7deb12a09")
-		)
-		(pin "4"
-			(uuid "8cf055e4-f04a-4079-ac41-84d661e331da")
-		)
-		(pin "3"
-			(uuid "d741dad6-d31e-4cf4-bf3e-15d8a12f356a")
-		)
-		(pin "1"
-			(uuid "185eb829-8450-440b-9b9c-d6388bb8e467")
-		)
-		(instances
-			(project "frank_core"
-				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
-					(reference "J16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "FRANK:C")
-		(at 21.59 50.8 0)
+		(at 21.59 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3313,7 +3463,7 @@
 		(dnp yes)
 		(uuid "19ca361d-b99d-463e-9a9d-e85f9a2b67a8")
 		(property "Reference" "C65"
-			(at 22.04 48.903 0)
+			(at 22.04 43.823 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3324,7 +3474,7 @@
 			)
 		)
 		(property "Value" "100 nF 50 V"
-			(at 22.04 52.9087 0)
+			(at 22.04 47.8287 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3336,7 +3486,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:C_0805_2012Metric"
-			(at 21.59 50.8 0)
+			(at 21.59 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3347,7 +3497,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 50.8 0)
+			(at 21.59 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3358,7 +3508,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 21.59 50.8 0)
+			(at 21.59 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3369,7 +3519,7 @@
 			)
 		)
 		(property "Capacitance" "100 nF"
-			(at 22.04 52.9087 0)
+			(at 22.04 47.8287 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3380,7 +3530,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 21.59 50.8 0)
+			(at 21.59 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3400,6 +3550,83 @@
 			(project "frank_core"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
 					(reference "C65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:GND")
+		(at 120.65 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "32de5f75-6c9f-4288-a55d-c5d0999802f7")
+		(property "Reference" "#PWR0203"
+			(at 120.65 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 120.65 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "21f3f211-1990-488b-88ab-b6009ee2002b")
+		)
+		(instances
+			(project "frank_core"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
@@ -3484,17 +3711,17 @@
 	)
 	(symbol
 		(lib_id "FRANK:R")
-		(at 217.17 78.74 90)
+		(at 92.71 63.5 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
-		(uuid "4b2ed2d8-b1f2-4e85-9085-625707e26c2f")
-		(property "Reference" "R37"
-			(at 217.17 76.489 90)
+		(dnp yes)
+		(uuid "4af8b411-ce1b-44d0-a76e-9ebb7e5e63f8")
+		(property "Reference" "R91"
+			(at 92.964 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3504,7 +3731,7 @@
 			)
 		)
 		(property "Value" "470 Ω"
-			(at 217.17 81.0212 90)
+			(at 98.552 62.484 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3514,7 +3741,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
-			(at 217.17 78.74 0)
+			(at 92.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3525,7 +3752,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 78.74 0)
+			(at 92.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3536,7 +3763,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 217.17 78.74 0)
+			(at 92.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3547,7 +3774,97 @@
 			)
 		)
 		(property "LCSC" "C17710"
-			(at 217.17 78.74 0)
+			(at 92.71 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c963374-98f0-4ad3-934c-ea0b3e5877e2")
+		)
+		(pin "2"
+			(uuid "28377c4b-cc76-4617-b9e8-a8c0f85a3d28")
+		)
+		(instances
+			(project "frank_core"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
+					(reference "R91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:R")
+		(at 219.71 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b2ed2d8-b1f2-4e85-9085-625707e26c2f")
+		(property "Reference" "R37"
+			(at 219.964 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470 Ω"
+			(at 225.552 77.724 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 219.71 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 219.71 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17710"
+			(at 219.71 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3664,7 +3981,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:+3V3")
-		(at 50.8 43.18 0)
+		(at 50.8 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3674,7 +3991,7 @@
 		(dnp no)
 		(uuid "4e8ba3f4-b3bb-44fe-b24d-d8ca0940873b")
 		(property "Reference" "#PWR0197"
-			(at 50.8 46.99 0)
+			(at 50.8 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3685,7 +4002,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 50.8 39.624 0)
+			(at 50.8 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3695,7 +4012,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 43.18 0)
+			(at 50.8 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3706,7 +4023,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 43.18 0)
+			(at 50.8 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3717,7 +4034,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 50.8 43.18 0)
+			(at 50.8 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3734,6 +4051,107 @@
 			(project "frank_core"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
 					(reference "#PWR0197")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:LED")
+		(at 107.95 63.5 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "54e2b1fb-94d3-45c8-8080-59f2b22e9907")
+		(property "Reference" "LD7"
+			(at 104.648 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 117.348 62.484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FRANK:LED_0805"
+			(at 107.95 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 107.95 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 107.95 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 107.95 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6efbc96-c6ec-4c91-9367-86de61d7372a")
+		)
+		(pin "2"
+			(uuid "fcf7810c-a8a2-45dd-86cd-18f05ff37853")
+		)
+		(instances
+			(project "frank_core"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
+					(reference "LD7")
 					(unit 1)
 				)
 			)
@@ -3818,17 +4236,17 @@
 	)
 	(symbol
 		(lib_id "FRANK:R")
-		(at 69.85 50.8 180)
+		(at 219.71 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "660348c7-2baa-4c41-b50f-ba775c1f6772")
-		(property "Reference" "R42"
-			(at 67.599 50.8 90)
+		(dnp no)
+		(uuid "5dcb57c5-63cf-424b-b6a5-b43c43dcd0c9")
+		(property "Reference" "R48"
+			(at 219.964 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3837,8 +4255,8 @@
 				)
 			)
 		)
-		(property "Value" "10 kΩ"
-			(at 72.101 50.8 90)
+		(property "Value" "470 Ω"
+			(at 225.552 80.264 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3848,7 +4266,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:R_0805_2012Metric"
-			(at 69.85 50.8 0)
+			(at 219.71 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3859,7 +4277,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 50.8 0)
+			(at 219.71 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3870,7 +4288,97 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 50.8 0)
+			(at 219.71 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17710"
+			(at 219.71 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1d066d5-ae70-4454-8dd6-8ff137255cb3")
+		)
+		(pin "2"
+			(uuid "88f0eca1-172f-4baa-ba8f-6aef52b5d4c2")
+		)
+		(instances
+			(project "frank_core"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:R")
+		(at 69.85 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "660348c7-2baa-4c41-b50f-ba775c1f6772")
+		(property "Reference" "R42"
+			(at 67.599 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 72.101 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 69.85 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3881,7 +4389,7 @@
 			)
 		)
 		(property "LCSC" "C17414"
-			(at 69.85 50.8 0)
+			(at 69.85 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4085,7 +4593,7 @@
 		(dnp yes)
 		(uuid "78ef5336-abf2-415f-860d-d0e0eb0bbd0a")
 		(property "Reference" "U4"
-			(at 52.9433 50.8 0)
+			(at 52.9433 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4266,6 +4774,201 @@
 		)
 	)
 	(symbol
+		(lib_id "FRANK:LED")
+		(at 234.95 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8113c227-d803-4095-89e6-828eb4a7c661")
+		(property "Reference" "LD6"
+			(at 231.648 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Blue"
+			(at 242.824 82.804 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FRANK:LED_0805"
+			(at 234.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 234.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 234.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 234.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ec269bc-a25c-43d9-a7c4-52443c74bda6")
+		)
+		(pin "2"
+			(uuid "6b9bc23e-a40b-4a5d-8a8f-1979a55088e5")
+		)
+		(instances
+			(project "frank_core"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
+					(reference "LD6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 97.79 49.53 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "8149d7f6-e83b-4f8a-aa51-88e47f0ba7d0")
+		(property "Reference" "J16"
+			(at 100.33 49.5301 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ESP"
+			(at 100.33 46.9901 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+			(at 97.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 97.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e7160f94-403f-44a3-916b-fa2dc3bb531b")
+		)
+		(pin "4"
+			(uuid "fb0a0a29-3404-4da2-8c1d-da09735196dc")
+		)
+		(pin "5"
+			(uuid "7eeefdcb-106a-4502-8d60-348909656d15")
+		)
+		(pin "6"
+			(uuid "beb6ea2c-f022-45bb-a37f-0c96c96bd7b4")
+		)
+		(pin "1"
+			(uuid "06450aa3-fa47-4742-8558-adc67e2ec4e7")
+		)
+		(pin "3"
+			(uuid "23bbae5a-9003-4363-848b-469239b0b716")
+		)
+		(instances
+			(project "frank_core"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "FRANK:RMC20452T")
 		(at 196.85 83.82 0)
 		(unit 1)
@@ -4416,7 +5119,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:+3V3")
-		(at 69.85 43.18 0)
+		(at 88.9 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4424,9 +5127,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "939ca6cc-e33d-4e45-a0a8-0264c3a1c557")
-		(property "Reference" "#PWR0199"
-			(at 69.85 46.99 0)
+		(uuid "8cfb45f1-4522-4ef2-bfc8-e4e0ebff86d5")
+		(property "Reference" "#PWR0204"
+			(at 88.9 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4437,7 +5140,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 69.85 39.624 0)
+			(at 88.9 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4447,7 +5150,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 43.18 0)
+			(at 88.9 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4458,7 +5161,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 43.18 0)
+			(at 88.9 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4469,7 +5172,84 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 69.85 43.18 0)
+			(at 88.9 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4c762dc-223a-4d18-a0de-c8ff9384a5af")
+		)
+		(instances
+			(project "frank_core"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
+					(reference "#PWR0204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:+3V3")
+		(at 69.85 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "939ca6cc-e33d-4e45-a0a8-0264c3a1c557")
+		(property "Reference" "#PWR0199"
+			(at 69.85 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 69.85 34.544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 69.85 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4493,7 +5273,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:LED")
-		(at 228.6 78.74 180)
+		(at 234.95 78.74 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4503,7 +5283,7 @@
 		(dnp no)
 		(uuid "9bd4da2a-4d1b-4082-a0bc-9de5a7f47877")
 		(property "Reference" "LD4"
-			(at 228.6 81.28 0)
+			(at 231.648 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4512,8 +5292,8 @@
 				)
 			)
 		)
-		(property "Value" "Green"
-			(at 228.6 76.2 0)
+		(property "Value" "Red"
+			(at 242.316 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4523,7 +5303,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:LED_0805"
-			(at 228.6 78.74 0)
+			(at 234.95 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4534,7 +5314,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 78.74 0)
+			(at 234.95 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4545,7 +5325,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 228.6 78.74 0)
+			(at 234.95 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4556,7 +5336,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 228.6 78.74 0)
+			(at 234.95 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4567,7 +5347,7 @@
 			)
 		)
 		(property "LCSC" "C2297"
-			(at 228.6 78.74 0)
+			(at 234.95 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4929,7 +5709,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:+3V3")
-		(at 21.59 43.18 0)
+		(at 21.59 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4939,7 +5719,7 @@
 		(dnp no)
 		(uuid "aaf660c6-814c-4582-ab8f-b99e9352922e")
 		(property "Reference" "#PWR0201"
-			(at 21.59 46.99 0)
+			(at 21.59 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4950,7 +5730,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 21.59 39.624 0)
+			(at 21.59 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4960,7 +5740,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 43.18 0)
+			(at 21.59 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4971,7 +5751,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 43.18 0)
+			(at 21.59 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4982,7 +5762,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 21.59 43.18 0)
+			(at 21.59 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5187,7 +5967,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:+3V3")
-		(at 31.75 43.18 0)
+		(at 31.75 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5197,7 +5977,7 @@
 		(dnp no)
 		(uuid "bcc897df-ed71-4deb-aa0e-c8bce20562d6")
 		(property "Reference" "#PWR0198"
-			(at 31.75 46.99 0)
+			(at 31.75 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5208,7 +5988,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 31.75 39.624 0)
+			(at 31.75 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5218,7 +5998,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 43.18 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5229,7 +6009,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 43.18 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5240,7 +6020,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 31.75 43.18 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5263,18 +6043,18 @@
 		)
 	)
 	(symbol
-		(lib_id "FRANK:R")
-		(at 31.75 50.8 180)
+		(lib_id "FRANK:LED")
+		(at 234.95 81.28 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "c7f99a62-9e27-48a8-b1d4-8b79e1314ffa")
-		(property "Reference" "R38"
-			(at 29.499 50.8 90)
+		(dnp no)
+		(uuid "be5f371d-57f9-4651-b484-e00a73c6b6ba")
+		(property "Reference" "LD5"
+			(at 231.648 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5283,8 +6063,8 @@
 				)
 			)
 		)
-		(property "Value" "10 kΩ"
-			(at 34.001 50.8 90)
+		(property "Value" "Green"
+			(at 243.332 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5293,8 +6073,8 @@
 				)
 			)
 		)
-		(property "Footprint" "FRANK:R_0805_2012Metric"
-			(at 31.75 50.8 0)
+		(property "Footprint" "FRANK:LED_0805"
+			(at 234.95 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5305,7 +6085,108 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 50.8 0)
+			(at 234.95 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 234.95 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 234.95 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 234.95 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9566bd53-ecee-4cc4-979c-75e5ad37188e")
+		)
+		(pin "2"
+			(uuid "f5211a25-1b58-4e91-ad1e-fdf262ea7a0b")
+		)
+		(instances
+			(project "frank_core"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
+					(reference "LD5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:R")
+		(at 31.75 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "c7f99a62-9e27-48a8-b1d4-8b79e1314ffa")
+		(property "Reference" "R38"
+			(at 29.499 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 34.001 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 31.75 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5316,7 +6197,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 31.75 50.8 0)
+			(at 31.75 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5327,7 +6208,7 @@
 			)
 		)
 		(property "LCSC" "C17414"
-			(at 31.75 50.8 0)
+			(at 31.75 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5354,7 +6235,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:GND")
-		(at 234.95 81.28 0)
+		(at 247.65 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5364,7 +6245,7 @@
 		(dnp no)
 		(uuid "e2b77421-51c4-410c-ba60-68f5118a0038")
 		(property "Reference" "#PWR193"
-			(at 234.95 87.63 0)
+			(at 247.65 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5375,7 +6256,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 85.09 0)
+			(at 247.65 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5385,7 +6266,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 81.28 0)
+			(at 247.65 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5396,7 +6277,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 81.28 0)
+			(at 247.65 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5407,7 +6288,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 234.95 81.28 0)
+			(at 247.65 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5501,6 +6382,96 @@
 			(project "frank_core"
 				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
 					(reference "#PWR192")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:R")
+		(at 219.71 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9bd5016-04e6-40aa-89d0-341f5e2f6d6f")
+		(property "Reference" "R90"
+			(at 219.964 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470 Ω"
+			(at 225.552 82.804 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FRANK:R_0805_2012Metric"
+			(at 219.71 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 219.71 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17710"
+			(at 219.71 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "494dc245-5815-4009-9991-8192cb2aefb8")
+		)
+		(pin "2"
+			(uuid "52e07266-0fbb-458b-9a53-aabfc8501518")
+		)
+		(instances
+			(project "frank_core"
+				(path "/31e29fe6-edab-47a0-8248-0000ea205779/702c06bb-75b3-4be0-8d61-3ee3a4e07c12"
+					(reference "R90")
 					(unit 1)
 				)
 			)
