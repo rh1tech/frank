@@ -70,13 +70,11 @@ The firmware is made for these boards by its own repositories. The up-to-date li
 | ScummVM | [frank-quest](https://github.com/rh1tech/frank-quest) | needed |
 | Cannon Fodder | [frank-fodder](https://github.com/rh1tech/frank-fodder) | needed |
 | Carmageddon | [frank-carma](https://github.com/rh1tech/frank-carma) | needed |
-| Castlevania: Symphony of the Night | [frank-castle](https://github.com/rh1tech/frank-castle) | needed |
 | Diablo | [frank-diablo](https://github.com/rh1tech/frank-diablo) | needed |
 | Dungeon Keeper | [frank-dk1](https://github.com/rh1tech/frank-dk1) | needed |
 | Quake II | [frank-quake2](https://github.com/rh1tech/frank-quake2) | needed |
 | Red Alert | [frank-redalert](https://github.com/rh1tech/frank-redalert) | needed |
 | Warcraft | [frank-war1](https://github.com/rh1tech/frank-war1) | needed |
-| Warcraft II | [frank-war2](https://github.com/rh1tech/frank-war2) | needed |
 
 ### Systems and tools
 
