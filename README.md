@@ -76,7 +76,6 @@ The firmware is made for these boards by its own repositories. The up-to-date li
 | Quake II | [frank-quake2](https://github.com/rh1tech/frank-quake2) | needed |
 | Red Alert | [frank-redalert](https://github.com/rh1tech/frank-redalert) | needed |
 | Warcraft | [frank-war1](https://github.com/rh1tech/frank-war1) | needed |
-| Warcraft II | [frank-war2](https://github.com/rh1tech/frank-war2) | needed |
 
 ### Systems and tools
 
